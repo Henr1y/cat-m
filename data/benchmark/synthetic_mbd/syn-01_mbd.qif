@@ -1,0 +1,5396 @@
+<?xml version='1.0' encoding='utf-8'?>
+<QIFDocument xmlns="http://qifstandards.org/xsd/qif3" versionQIF="3.0.0" idMax="704">
+  <QPId>b05863b6-c9d0-5674-8090-7e0874eb059d</QPId>
+  <Header>
+    <Application>
+      <Name>CAT-M pythonocc Parametric AP242-QIF 3.0 MBD Generator</Name>
+    </Application>
+  </Header>
+  <StandardsDefinitions n="1">
+    <Standard id="10">
+      <Organization>
+        <StandardsOrganizationEnum>ASME</StandardsOrganizationEnum>
+      </Organization>
+      <Designator>Y14.5 2009</Designator>
+    </Standard>
+  </StandardsDefinitions>
+  <FileUnits>
+    <PrimaryUnits>
+      <PMIAngularUnit>
+        <SIUnitName>radian</SIUnitName>
+        <UnitName>degree</UnitName>
+      </PMIAngularUnit>
+      <LinearUnit>
+        <SIUnitName>meter</SIUnitName>
+        <UnitName>mm</UnitName>
+      </LinearUnit>
+    </PrimaryUnits>
+  </FileUnits>
+  <DatumDefinitions n="3">
+    <DatumDefinition id="662">
+      <DatumLabel>A</DatumLabel>
+      <FeatureNominalIds n="1">
+        <Id>660</Id>
+      </FeatureNominalIds>
+    </DatumDefinition>
+    <DatumDefinition id="666">
+      <DatumLabel>B</DatumLabel>
+      <FeatureNominalIds n="1">
+        <Id>664</Id>
+      </FeatureNominalIds>
+    </DatumDefinition>
+    <DatumDefinition id="670">
+      <DatumLabel>C</DatumLabel>
+      <FeatureNominalIds n="1">
+        <Id>668</Id>
+      </FeatureNominalIds>
+    </DatumDefinition>
+  </DatumDefinitions>
+  <DatumReferenceFrames n="3">
+    <DatumReferenceFrame id="677">
+      <Datums n="1">
+        <Datum>
+          <SimpleDatum>
+            <DatumDefinitionId>662</DatumDefinitionId>
+            <MaterialModifier>NONE</MaterialModifier>
+            <ReferencedComponent>ACTUAL</ReferencedComponent>
+          </SimpleDatum>
+          <Precedence>
+            <PrecedenceEnum>PRIMARY</PrecedenceEnum>
+          </Precedence>
+        </Datum>
+      </Datums>
+    </DatumReferenceFrame>
+    <DatumReferenceFrame id="678">
+      <Datums n="2">
+        <Datum>
+          <SimpleDatum>
+            <DatumDefinitionId>662</DatumDefinitionId>
+            <MaterialModifier>NONE</MaterialModifier>
+            <ReferencedComponent>ACTUAL</ReferencedComponent>
+          </SimpleDatum>
+          <Precedence>
+            <PrecedenceEnum>PRIMARY</PrecedenceEnum>
+          </Precedence>
+        </Datum>
+        <Datum>
+          <SimpleDatum>
+            <DatumDefinitionId>666</DatumDefinitionId>
+            <MaterialModifier>NONE</MaterialModifier>
+            <ReferencedComponent>ACTUAL</ReferencedComponent>
+          </SimpleDatum>
+          <Precedence>
+            <PrecedenceEnum>SECONDARY</PrecedenceEnum>
+          </Precedence>
+        </Datum>
+      </Datums>
+    </DatumReferenceFrame>
+    <DatumReferenceFrame id="679">
+      <Datums n="3">
+        <Datum>
+          <SimpleDatum>
+            <DatumDefinitionId>662</DatumDefinitionId>
+            <MaterialModifier>NONE</MaterialModifier>
+            <ReferencedComponent>ACTUAL</ReferencedComponent>
+          </SimpleDatum>
+          <Precedence>
+            <PrecedenceEnum>PRIMARY</PrecedenceEnum>
+          </Precedence>
+        </Datum>
+        <Datum>
+          <SimpleDatum>
+            <DatumDefinitionId>666</DatumDefinitionId>
+            <MaterialModifier>NONE</MaterialModifier>
+            <ReferencedComponent>ACTUAL</ReferencedComponent>
+          </SimpleDatum>
+          <Precedence>
+            <PrecedenceEnum>SECONDARY</PrecedenceEnum>
+          </Precedence>
+        </Datum>
+        <Datum>
+          <SimpleDatum>
+            <DatumDefinitionId>670</DatumDefinitionId>
+            <MaterialModifier>NONE</MaterialModifier>
+            <ReferencedComponent>ACTUAL</ReferencedComponent>
+          </SimpleDatum>
+          <Precedence>
+            <PrecedenceEnum>TERTIARY</PrecedenceEnum>
+          </Precedence>
+        </Datum>
+      </Datums>
+    </DatumReferenceFrame>
+  </DatumReferenceFrames>
+  <Features>
+    <FeatureDefinitions n="5">
+      <PlaneFeatureDefinition id="659" />
+      <PlaneFeatureDefinition id="663" />
+      <PlaneFeatureDefinition id="667" />
+      <CylinderFeatureDefinition id="671">
+        <InternalExternal>INTERNAL</InternalExternal>
+        <Diameter>10.000000</Diameter>
+        <BottomEnum>THROUGH</BottomEnum>
+      </CylinderFeatureDefinition>
+      <CylinderFeatureDefinition id="674">
+        <InternalExternal>INTERNAL</InternalExternal>
+        <Diameter>10.000000</Diameter>
+        <BottomEnum>THROUGH</BottomEnum>
+      </CylinderFeatureDefinition>
+    </FeatureDefinitions>
+    <FeatureNominals n="5">
+      <PlaneFeatureNominal id="660">
+        <FeatureDefinitionId>659</FeatureDefinitionId>
+        <Name>GT-DATUM-A</Name>
+        <EntityInternalIds n="1">
+          <Id>589</Id>
+        </EntityInternalIds>
+      </PlaneFeatureNominal>
+      <PlaneFeatureNominal id="664">
+        <FeatureDefinitionId>663</FeatureDefinitionId>
+        <Name>GT-DATUM-B</Name>
+        <EntityInternalIds n="1">
+          <Id>56</Id>
+        </EntityInternalIds>
+      </PlaneFeatureNominal>
+      <PlaneFeatureNominal id="668">
+        <FeatureDefinitionId>667</FeatureDefinitionId>
+        <Name>GT-DATUM-C</Name>
+        <EntityInternalIds n="1">
+          <Id>33</Id>
+        </EntityInternalIds>
+      </PlaneFeatureNominal>
+      <CylinderFeatureNominal id="672">
+        <FeatureDefinitionId>671</FeatureDefinitionId>
+        <Name>GT-HOLE-1</Name>
+        <EntityInternalIds n="1">
+          <Id>635</Id>
+        </EntityInternalIds>
+        <AxisPoint>30.000000 35.000000 10.000000</AxisPoint>
+        <Direction>0 0 1</Direction>
+      </CylinderFeatureNominal>
+      <CylinderFeatureNominal id="675">
+        <FeatureDefinitionId>674</FeatureDefinitionId>
+        <Name>GT-HOLE-2</Name>
+        <EntityInternalIds n="1">
+          <Id>658</Id>
+        </EntityInternalIds>
+        <AxisPoint>70.000000 35.000000 10.000000</AxisPoint>
+        <Direction>0 0 1</Direction>
+      </CylinderFeatureNominal>
+    </FeatureNominals>
+    <FeatureItems n="5">
+      <PlaneFeatureItem id="661">
+        <FeatureNominalId>660</FeatureNominalId>
+        <FeatureName>GT-DATUM-A</FeatureName>
+      </PlaneFeatureItem>
+      <PlaneFeatureItem id="665">
+        <FeatureNominalId>664</FeatureNominalId>
+        <FeatureName>GT-DATUM-B</FeatureName>
+      </PlaneFeatureItem>
+      <PlaneFeatureItem id="669">
+        <FeatureNominalId>668</FeatureNominalId>
+        <FeatureName>GT-DATUM-C</FeatureName>
+      </PlaneFeatureItem>
+      <CylinderFeatureItem id="673">
+        <FeatureNominalId>672</FeatureNominalId>
+        <FeatureName>GT-HOLE-1</FeatureName>
+      </CylinderFeatureItem>
+      <CylinderFeatureItem id="676">
+        <FeatureNominalId>675</FeatureNominalId>
+        <FeatureName>GT-HOLE-2</FeatureName>
+      </CylinderFeatureItem>
+    </FeatureItems>
+  </Features>
+  <Characteristics>
+    <FormalStandardId>10</FormalStandardId>
+    <CharacteristicDefinitions n="7">
+      <FlatnessCharacteristicDefinition id="680">
+        <Name>FLATNESS_A</Name>
+        <ToleranceValue>0.015000</ToleranceValue>
+        <MaterialCondition>NONE</MaterialCondition>
+      </FlatnessCharacteristicDefinition>
+      <PerpendicularityCharacteristicDefinition id="683">
+        <Name>PERP_B_TO_A</Name>
+        <ToleranceValue>0.030000</ToleranceValue>
+        <DatumReferenceFrameId>677</DatumReferenceFrameId>
+        <MaterialCondition>NONE</MaterialCondition>
+      </PerpendicularityCharacteristicDefinition>
+      <PerpendicularityCharacteristicDefinition id="686">
+        <Name>PERP_C_TO_AB</Name>
+        <ToleranceValue>0.030000</ToleranceValue>
+        <DatumReferenceFrameId>678</DatumReferenceFrameId>
+        <MaterialCondition>NONE</MaterialCondition>
+      </PerpendicularityCharacteristicDefinition>
+      <DiameterCharacteristicDefinition id="689">
+        <Name>DIAM_HOLE_1</Name>
+        <ToleranceValue>0.040000</ToleranceValue>
+      </DiameterCharacteristicDefinition>
+      <PositionCharacteristicDefinition id="692">
+        <Name>POS_HOLE_1</Name>
+        <ToleranceValue>0.060000</ToleranceValue>
+        <DatumReferenceFrameId>679</DatumReferenceFrameId>
+        <MaterialCondition>NONE</MaterialCondition>
+      </PositionCharacteristicDefinition>
+      <DiameterCharacteristicDefinition id="695">
+        <Name>DIAM_HOLE_2</Name>
+        <ToleranceValue>0.040000</ToleranceValue>
+      </DiameterCharacteristicDefinition>
+      <PositionCharacteristicDefinition id="698">
+        <Name>POS_HOLE_2</Name>
+        <ToleranceValue>0.060000</ToleranceValue>
+        <DatumReferenceFrameId>679</DatumReferenceFrameId>
+        <MaterialCondition>NONE</MaterialCondition>
+      </PositionCharacteristicDefinition>
+    </CharacteristicDefinitions>
+    <CharacteristicNominals n="7">
+      <FlatnessCharacteristicNominal id="681">
+        <CharacteristicDefinitionId>680</CharacteristicDefinitionId>
+        <Name>FLATNESS_A</Name>
+        <FeatureNominalIds n="1">
+          <Id>660</Id>
+        </FeatureNominalIds>
+      </FlatnessCharacteristicNominal>
+      <PerpendicularityCharacteristicNominal id="684">
+        <CharacteristicDefinitionId>683</CharacteristicDefinitionId>
+        <Name>PERP_B_TO_A</Name>
+        <FeatureNominalIds n="1">
+          <Id>664</Id>
+        </FeatureNominalIds>
+      </PerpendicularityCharacteristicNominal>
+      <PerpendicularityCharacteristicNominal id="687">
+        <CharacteristicDefinitionId>686</CharacteristicDefinitionId>
+        <Name>PERP_C_TO_AB</Name>
+        <FeatureNominalIds n="1">
+          <Id>668</Id>
+        </FeatureNominalIds>
+      </PerpendicularityCharacteristicNominal>
+      <DiameterCharacteristicNominal id="690">
+        <CharacteristicDefinitionId>689</CharacteristicDefinitionId>
+        <Name>DIAM_HOLE_1</Name>
+        <TargetValue>10.000000</TargetValue>
+        <FeatureNominalIds n="1">
+          <Id>672</Id>
+        </FeatureNominalIds>
+      </DiameterCharacteristicNominal>
+      <PositionCharacteristicNominal id="693">
+        <CharacteristicDefinitionId>692</CharacteristicDefinitionId>
+        <Name>POS_HOLE_1</Name>
+        <FeatureNominalIds n="1">
+          <Id>672</Id>
+        </FeatureNominalIds>
+      </PositionCharacteristicNominal>
+      <DiameterCharacteristicNominal id="696">
+        <CharacteristicDefinitionId>695</CharacteristicDefinitionId>
+        <Name>DIAM_HOLE_2</Name>
+        <TargetValue>10.000000</TargetValue>
+        <FeatureNominalIds n="1">
+          <Id>675</Id>
+        </FeatureNominalIds>
+      </DiameterCharacteristicNominal>
+      <PositionCharacteristicNominal id="699">
+        <CharacteristicDefinitionId>698</CharacteristicDefinitionId>
+        <Name>POS_HOLE_2</Name>
+        <FeatureNominalIds n="1">
+          <Id>675</Id>
+        </FeatureNominalIds>
+      </PositionCharacteristicNominal>
+    </CharacteristicNominals>
+    <CharacteristicItems n="7">
+      <FlatnessCharacteristicItem id="682">
+        <Name>FLATNESS_A</Name>
+        <CharacteristicNominalId>681</CharacteristicNominalId>
+      </FlatnessCharacteristicItem>
+      <PerpendicularityCharacteristicItem id="685">
+        <Name>PERP_B_TO_A</Name>
+        <CharacteristicNominalId>684</CharacteristicNominalId>
+      </PerpendicularityCharacteristicItem>
+      <PerpendicularityCharacteristicItem id="688">
+        <Name>PERP_C_TO_AB</Name>
+        <CharacteristicNominalId>687</CharacteristicNominalId>
+      </PerpendicularityCharacteristicItem>
+      <DiameterCharacteristicItem id="691">
+        <Name>DIAM_HOLE_1</Name>
+        <CharacteristicNominalId>690</CharacteristicNominalId>
+      </DiameterCharacteristicItem>
+      <PositionCharacteristicItem id="694">
+        <Name>POS_HOLE_1</Name>
+        <CharacteristicNominalId>693</CharacteristicNominalId>
+      </PositionCharacteristicItem>
+      <DiameterCharacteristicItem id="697">
+        <Name>DIAM_HOLE_2</Name>
+        <CharacteristicNominalId>696</CharacteristicNominalId>
+      </DiameterCharacteristicItem>
+      <PositionCharacteristicItem id="700">
+        <Name>POS_HOLE_2</Name>
+        <CharacteristicNominalId>699</CharacteristicNominalId>
+      </PositionCharacteristicItem>
+    </CharacteristicItems>
+  </Characteristics>
+  <Product>
+    <GeometrySet>
+      <PointSet n="124">
+        <Point id="13">
+          <XYZ>0.00000000 0.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="15">
+          <XYZ>0.00000000 0.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="17">
+          <XYZ>0.00000000 70.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="19">
+          <XYZ>0.00000000 70.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="36">
+          <XYZ>0.00000000 0.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="38">
+          <XYZ>100.00000000 0.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="40">
+          <XYZ>100.00000000 0.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="42">
+          <XYZ>0.00000000 0.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="59">
+          <XYZ>0.00000000 70.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="61">
+          <XYZ>0.00000000 0.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="63">
+          <XYZ>100.00000000 0.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="65">
+          <XYZ>100.00000000 70.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="80">
+          <XYZ>35.00000000 35.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="82">
+          <XYZ>34.81458644 33.65101614 20.00000000</XYZ>
+        </Point>
+        <Point id="84">
+          <XYZ>34.27209702 32.40208025 20.00000000</XYZ>
+        </Point>
+        <Point id="86">
+          <XYZ>33.41276572 31.34582018 20.00000000</XYZ>
+        </Point>
+        <Point id="88">
+          <XYZ>32.30032519 30.56057391 20.00000000</XYZ>
+        </Point>
+        <Point id="90">
+          <XYZ>31.01728007 30.10457956 20.00000000</XYZ>
+        </Point>
+        <Point id="92">
+          <XYZ>29.65878793 30.01165615 20.00000000</XYZ>
+        </Point>
+        <Point id="94">
+          <XYZ>28.32560194 30.28869539 20.00000000</XYZ>
+        </Point>
+        <Point id="96">
+          <XYZ>27.11659839 30.91515053 20.00000000</XYZ>
+        </Point>
+        <Point id="98">
+          <XYZ>26.12144355 31.84456028 20.00000000</XYZ>
+        </Point>
+        <Point id="100">
+          <XYZ>25.41394349 33.00799455 20.00000000</XYZ>
+        </Point>
+        <Point id="102">
+          <XYZ>25.04657027 34.31916675 20.00000000</XYZ>
+        </Point>
+        <Point id="104">
+          <XYZ>25.04657027 35.68083325 20.00000000</XYZ>
+        </Point>
+        <Point id="106">
+          <XYZ>25.41394349 36.99200545 20.00000000</XYZ>
+        </Point>
+        <Point id="108">
+          <XYZ>26.12144355 38.15543972 20.00000000</XYZ>
+        </Point>
+        <Point id="110">
+          <XYZ>27.11659839 39.08484947 20.00000000</XYZ>
+        </Point>
+        <Point id="112">
+          <XYZ>28.32560194 39.71130461 20.00000000</XYZ>
+        </Point>
+        <Point id="114">
+          <XYZ>29.65878793 39.98834385 20.00000000</XYZ>
+        </Point>
+        <Point id="116">
+          <XYZ>31.01728007 39.89542044 20.00000000</XYZ>
+        </Point>
+        <Point id="118">
+          <XYZ>32.30032519 39.43942609 20.00000000</XYZ>
+        </Point>
+        <Point id="120">
+          <XYZ>33.41276572 38.65417982 20.00000000</XYZ>
+        </Point>
+        <Point id="122">
+          <XYZ>34.27209702 37.59791975 20.00000000</XYZ>
+        </Point>
+        <Point id="124">
+          <XYZ>34.81458644 36.34898386 20.00000000</XYZ>
+        </Point>
+        <Point id="196">
+          <XYZ>75.00000000 35.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="198">
+          <XYZ>74.81458644 33.65101614 20.00000000</XYZ>
+        </Point>
+        <Point id="200">
+          <XYZ>74.27209702 32.40208025 20.00000000</XYZ>
+        </Point>
+        <Point id="202">
+          <XYZ>73.41276572 31.34582018 20.00000000</XYZ>
+        </Point>
+        <Point id="204">
+          <XYZ>72.30032519 30.56057391 20.00000000</XYZ>
+        </Point>
+        <Point id="206">
+          <XYZ>71.01728007 30.10457956 20.00000000</XYZ>
+        </Point>
+        <Point id="208">
+          <XYZ>69.65878793 30.01165615 20.00000000</XYZ>
+        </Point>
+        <Point id="210">
+          <XYZ>68.32560194 30.28869539 20.00000000</XYZ>
+        </Point>
+        <Point id="212">
+          <XYZ>67.11659839 30.91515053 20.00000000</XYZ>
+        </Point>
+        <Point id="214">
+          <XYZ>66.12144355 31.84456028 20.00000000</XYZ>
+        </Point>
+        <Point id="216">
+          <XYZ>65.41394349 33.00799455 20.00000000</XYZ>
+        </Point>
+        <Point id="218">
+          <XYZ>65.04657027 34.31916675 20.00000000</XYZ>
+        </Point>
+        <Point id="220">
+          <XYZ>65.04657027 35.68083325 20.00000000</XYZ>
+        </Point>
+        <Point id="222">
+          <XYZ>65.41394349 36.99200545 20.00000000</XYZ>
+        </Point>
+        <Point id="224">
+          <XYZ>66.12144355 38.15543972 20.00000000</XYZ>
+        </Point>
+        <Point id="226">
+          <XYZ>67.11659839 39.08484947 20.00000000</XYZ>
+        </Point>
+        <Point id="228">
+          <XYZ>68.32560194 39.71130461 20.00000000</XYZ>
+        </Point>
+        <Point id="230">
+          <XYZ>69.65878793 39.98834385 20.00000000</XYZ>
+        </Point>
+        <Point id="232">
+          <XYZ>71.01728007 39.89542044 20.00000000</XYZ>
+        </Point>
+        <Point id="234">
+          <XYZ>72.30032519 39.43942609 20.00000000</XYZ>
+        </Point>
+        <Point id="236">
+          <XYZ>73.41276572 38.65417982 20.00000000</XYZ>
+        </Point>
+        <Point id="238">
+          <XYZ>74.27209702 37.59791975 20.00000000</XYZ>
+        </Point>
+        <Point id="240">
+          <XYZ>74.81458644 36.34898386 20.00000000</XYZ>
+        </Point>
+        <Point id="314">
+          <XYZ>100.00000000 70.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="316">
+          <XYZ>0.00000000 70.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="318">
+          <XYZ>0.00000000 70.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="320">
+          <XYZ>100.00000000 70.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="337">
+          <XYZ>0.00000000 0.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="339">
+          <XYZ>0.00000000 70.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="341">
+          <XYZ>100.00000000 70.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="343">
+          <XYZ>100.00000000 0.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="358">
+          <XYZ>35.00000000 35.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="360">
+          <XYZ>34.81458644 36.34898386 0.00000000</XYZ>
+        </Point>
+        <Point id="362">
+          <XYZ>34.27209702 37.59791975 0.00000000</XYZ>
+        </Point>
+        <Point id="364">
+          <XYZ>33.41276572 38.65417982 0.00000000</XYZ>
+        </Point>
+        <Point id="366">
+          <XYZ>32.30032519 39.43942609 0.00000000</XYZ>
+        </Point>
+        <Point id="368">
+          <XYZ>31.01728007 39.89542044 0.00000000</XYZ>
+        </Point>
+        <Point id="370">
+          <XYZ>29.65878793 39.98834385 0.00000000</XYZ>
+        </Point>
+        <Point id="372">
+          <XYZ>28.32560194 39.71130461 0.00000000</XYZ>
+        </Point>
+        <Point id="374">
+          <XYZ>27.11659839 39.08484947 0.00000000</XYZ>
+        </Point>
+        <Point id="376">
+          <XYZ>26.12144355 38.15543972 0.00000000</XYZ>
+        </Point>
+        <Point id="378">
+          <XYZ>25.41394349 36.99200545 0.00000000</XYZ>
+        </Point>
+        <Point id="380">
+          <XYZ>25.04657027 35.68083325 0.00000000</XYZ>
+        </Point>
+        <Point id="382">
+          <XYZ>25.04657027 34.31916675 0.00000000</XYZ>
+        </Point>
+        <Point id="384">
+          <XYZ>25.41394349 33.00799455 0.00000000</XYZ>
+        </Point>
+        <Point id="386">
+          <XYZ>26.12144355 31.84456028 0.00000000</XYZ>
+        </Point>
+        <Point id="388">
+          <XYZ>27.11659839 30.91515053 0.00000000</XYZ>
+        </Point>
+        <Point id="390">
+          <XYZ>28.32560194 30.28869539 0.00000000</XYZ>
+        </Point>
+        <Point id="392">
+          <XYZ>29.65878793 30.01165615 0.00000000</XYZ>
+        </Point>
+        <Point id="394">
+          <XYZ>31.01728007 30.10457956 0.00000000</XYZ>
+        </Point>
+        <Point id="396">
+          <XYZ>32.30032519 30.56057391 0.00000000</XYZ>
+        </Point>
+        <Point id="398">
+          <XYZ>33.41276572 31.34582018 0.00000000</XYZ>
+        </Point>
+        <Point id="400">
+          <XYZ>34.27209702 32.40208025 0.00000000</XYZ>
+        </Point>
+        <Point id="402">
+          <XYZ>34.81458644 33.65101614 0.00000000</XYZ>
+        </Point>
+        <Point id="474">
+          <XYZ>75.00000000 35.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="476">
+          <XYZ>74.81458644 36.34898386 0.00000000</XYZ>
+        </Point>
+        <Point id="478">
+          <XYZ>74.27209702 37.59791975 0.00000000</XYZ>
+        </Point>
+        <Point id="480">
+          <XYZ>73.41276572 38.65417982 0.00000000</XYZ>
+        </Point>
+        <Point id="482">
+          <XYZ>72.30032519 39.43942609 0.00000000</XYZ>
+        </Point>
+        <Point id="484">
+          <XYZ>71.01728007 39.89542044 0.00000000</XYZ>
+        </Point>
+        <Point id="486">
+          <XYZ>69.65878793 39.98834385 0.00000000</XYZ>
+        </Point>
+        <Point id="488">
+          <XYZ>68.32560194 39.71130461 0.00000000</XYZ>
+        </Point>
+        <Point id="490">
+          <XYZ>67.11659839 39.08484947 0.00000000</XYZ>
+        </Point>
+        <Point id="492">
+          <XYZ>66.12144355 38.15543972 0.00000000</XYZ>
+        </Point>
+        <Point id="494">
+          <XYZ>65.41394349 36.99200545 0.00000000</XYZ>
+        </Point>
+        <Point id="496">
+          <XYZ>65.04657027 35.68083325 0.00000000</XYZ>
+        </Point>
+        <Point id="498">
+          <XYZ>65.04657027 34.31916675 0.00000000</XYZ>
+        </Point>
+        <Point id="500">
+          <XYZ>65.41394349 33.00799455 0.00000000</XYZ>
+        </Point>
+        <Point id="502">
+          <XYZ>66.12144355 31.84456028 0.00000000</XYZ>
+        </Point>
+        <Point id="504">
+          <XYZ>67.11659839 30.91515053 0.00000000</XYZ>
+        </Point>
+        <Point id="506">
+          <XYZ>68.32560194 30.28869539 0.00000000</XYZ>
+        </Point>
+        <Point id="508">
+          <XYZ>69.65878793 30.01165615 0.00000000</XYZ>
+        </Point>
+        <Point id="510">
+          <XYZ>71.01728007 30.10457956 0.00000000</XYZ>
+        </Point>
+        <Point id="512">
+          <XYZ>72.30032519 30.56057391 0.00000000</XYZ>
+        </Point>
+        <Point id="514">
+          <XYZ>73.41276572 31.34582018 0.00000000</XYZ>
+        </Point>
+        <Point id="516">
+          <XYZ>74.27209702 32.40208025 0.00000000</XYZ>
+        </Point>
+        <Point id="518">
+          <XYZ>74.81458644 33.65101614 0.00000000</XYZ>
+        </Point>
+        <Point id="592">
+          <XYZ>100.00000000 0.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="594">
+          <XYZ>100.00000000 0.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="596">
+          <XYZ>100.00000000 70.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="598">
+          <XYZ>100.00000000 70.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="615">
+          <XYZ>35.00000000 35.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="617">
+          <XYZ>35.00000000 35.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="619">
+          <XYZ>35.00000000 35.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="621">
+          <XYZ>35.00000000 35.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="638">
+          <XYZ>75.00000000 35.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="640">
+          <XYZ>75.00000000 35.00000000 0.00000000</XYZ>
+        </Point>
+        <Point id="642">
+          <XYZ>75.00000000 35.00000000 20.00000000</XYZ>
+        </Point>
+        <Point id="644">
+          <XYZ>75.00000000 35.00000000 20.00000000</XYZ>
+        </Point>
+      </PointSet>
+      <Curve12Set n="124">
+        <Segment12 id="23">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>20.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="26">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 0.00000000</StartPoint>
+            <EndPoint>20.00000000 -70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="29">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 -70.00000000</StartPoint>
+            <EndPoint>0.00000000 -70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="32">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 -70.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="46">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 100.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="49">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 100.00000000</StartPoint>
+            <EndPoint>20.00000000 100.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="52">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 100.00000000</StartPoint>
+            <EndPoint>20.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="55">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="69">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="72">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="75">
+          <Segment12Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="78">
+          <Segment12Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="128">
+          <Segment12Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000</StartPoint>
+            <EndPoint>34.81458644 33.65101614</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="131">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.81458644 33.65101614</StartPoint>
+            <EndPoint>34.27209702 32.40208025</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="134">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.27209702 32.40208025</StartPoint>
+            <EndPoint>33.41276572 31.34582018</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="137">
+          <Segment12Core domain="0 1">
+            <StartPoint>33.41276572 31.34582018</StartPoint>
+            <EndPoint>32.30032519 30.56057391</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="140">
+          <Segment12Core domain="0 1">
+            <StartPoint>32.30032519 30.56057391</StartPoint>
+            <EndPoint>31.01728007 30.10457956</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="143">
+          <Segment12Core domain="0 1">
+            <StartPoint>31.01728007 30.10457956</StartPoint>
+            <EndPoint>29.65878793 30.01165615</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="146">
+          <Segment12Core domain="0 1">
+            <StartPoint>29.65878793 30.01165615</StartPoint>
+            <EndPoint>28.32560194 30.28869539</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="149">
+          <Segment12Core domain="0 1">
+            <StartPoint>28.32560194 30.28869539</StartPoint>
+            <EndPoint>27.11659839 30.91515053</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="152">
+          <Segment12Core domain="0 1">
+            <StartPoint>27.11659839 30.91515053</StartPoint>
+            <EndPoint>26.12144355 31.84456028</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="155">
+          <Segment12Core domain="0 1">
+            <StartPoint>26.12144355 31.84456028</StartPoint>
+            <EndPoint>25.41394349 33.00799455</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="158">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.41394349 33.00799455</StartPoint>
+            <EndPoint>25.04657027 34.31916675</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="161">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.04657027 34.31916675</StartPoint>
+            <EndPoint>25.04657027 35.68083325</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="164">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.04657027 35.68083325</StartPoint>
+            <EndPoint>25.41394349 36.99200545</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="167">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.41394349 36.99200545</StartPoint>
+            <EndPoint>26.12144355 38.15543972</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="170">
+          <Segment12Core domain="0 1">
+            <StartPoint>26.12144355 38.15543972</StartPoint>
+            <EndPoint>27.11659839 39.08484947</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="173">
+          <Segment12Core domain="0 1">
+            <StartPoint>27.11659839 39.08484947</StartPoint>
+            <EndPoint>28.32560194 39.71130461</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="176">
+          <Segment12Core domain="0 1">
+            <StartPoint>28.32560194 39.71130461</StartPoint>
+            <EndPoint>29.65878793 39.98834385</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="179">
+          <Segment12Core domain="0 1">
+            <StartPoint>29.65878793 39.98834385</StartPoint>
+            <EndPoint>31.01728007 39.89542044</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="182">
+          <Segment12Core domain="0 1">
+            <StartPoint>31.01728007 39.89542044</StartPoint>
+            <EndPoint>32.30032519 39.43942609</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="185">
+          <Segment12Core domain="0 1">
+            <StartPoint>32.30032519 39.43942609</StartPoint>
+            <EndPoint>33.41276572 38.65417982</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="188">
+          <Segment12Core domain="0 1">
+            <StartPoint>33.41276572 38.65417982</StartPoint>
+            <EndPoint>34.27209702 37.59791975</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="191">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.27209702 37.59791975</StartPoint>
+            <EndPoint>34.81458644 36.34898386</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="194">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.81458644 36.34898386</StartPoint>
+            <EndPoint>35.00000000 35.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="244">
+          <Segment12Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000</StartPoint>
+            <EndPoint>74.81458644 33.65101614</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="247">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.81458644 33.65101614</StartPoint>
+            <EndPoint>74.27209702 32.40208025</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="250">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.27209702 32.40208025</StartPoint>
+            <EndPoint>73.41276572 31.34582018</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="253">
+          <Segment12Core domain="0 1">
+            <StartPoint>73.41276572 31.34582018</StartPoint>
+            <EndPoint>72.30032519 30.56057391</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="256">
+          <Segment12Core domain="0 1">
+            <StartPoint>72.30032519 30.56057391</StartPoint>
+            <EndPoint>71.01728007 30.10457956</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="259">
+          <Segment12Core domain="0 1">
+            <StartPoint>71.01728007 30.10457956</StartPoint>
+            <EndPoint>69.65878793 30.01165615</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="262">
+          <Segment12Core domain="0 1">
+            <StartPoint>69.65878793 30.01165615</StartPoint>
+            <EndPoint>68.32560194 30.28869539</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="265">
+          <Segment12Core domain="0 1">
+            <StartPoint>68.32560194 30.28869539</StartPoint>
+            <EndPoint>67.11659839 30.91515053</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="268">
+          <Segment12Core domain="0 1">
+            <StartPoint>67.11659839 30.91515053</StartPoint>
+            <EndPoint>66.12144355 31.84456028</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="271">
+          <Segment12Core domain="0 1">
+            <StartPoint>66.12144355 31.84456028</StartPoint>
+            <EndPoint>65.41394349 33.00799455</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="274">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.41394349 33.00799455</StartPoint>
+            <EndPoint>65.04657027 34.31916675</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="277">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.04657027 34.31916675</StartPoint>
+            <EndPoint>65.04657027 35.68083325</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="280">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.04657027 35.68083325</StartPoint>
+            <EndPoint>65.41394349 36.99200545</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="283">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.41394349 36.99200545</StartPoint>
+            <EndPoint>66.12144355 38.15543972</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="286">
+          <Segment12Core domain="0 1">
+            <StartPoint>66.12144355 38.15543972</StartPoint>
+            <EndPoint>67.11659839 39.08484947</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="289">
+          <Segment12Core domain="0 1">
+            <StartPoint>67.11659839 39.08484947</StartPoint>
+            <EndPoint>68.32560194 39.71130461</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="292">
+          <Segment12Core domain="0 1">
+            <StartPoint>68.32560194 39.71130461</StartPoint>
+            <EndPoint>69.65878793 39.98834385</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="295">
+          <Segment12Core domain="0 1">
+            <StartPoint>69.65878793 39.98834385</StartPoint>
+            <EndPoint>71.01728007 39.89542044</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="298">
+          <Segment12Core domain="0 1">
+            <StartPoint>71.01728007 39.89542044</StartPoint>
+            <EndPoint>72.30032519 39.43942609</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="301">
+          <Segment12Core domain="0 1">
+            <StartPoint>72.30032519 39.43942609</StartPoint>
+            <EndPoint>73.41276572 38.65417982</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="304">
+          <Segment12Core domain="0 1">
+            <StartPoint>73.41276572 38.65417982</StartPoint>
+            <EndPoint>74.27209702 37.59791975</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="307">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.27209702 37.59791975</StartPoint>
+            <EndPoint>74.81458644 36.34898386</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="310">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.81458644 36.34898386</StartPoint>
+            <EndPoint>75.00000000 35.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="324">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 100.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="327">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>20.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="330">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 0.00000000</StartPoint>
+            <EndPoint>20.00000000 100.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="333">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 100.00000000</StartPoint>
+            <EndPoint>0.00000000 100.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="347">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="350">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="353">
+          <Segment12Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="356">
+          <Segment12Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="406">
+          <Segment12Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000</StartPoint>
+            <EndPoint>34.81458644 36.34898386</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="409">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.81458644 36.34898386</StartPoint>
+            <EndPoint>34.27209702 37.59791975</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="412">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.27209702 37.59791975</StartPoint>
+            <EndPoint>33.41276572 38.65417982</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="415">
+          <Segment12Core domain="0 1">
+            <StartPoint>33.41276572 38.65417982</StartPoint>
+            <EndPoint>32.30032519 39.43942609</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="418">
+          <Segment12Core domain="0 1">
+            <StartPoint>32.30032519 39.43942609</StartPoint>
+            <EndPoint>31.01728007 39.89542044</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="421">
+          <Segment12Core domain="0 1">
+            <StartPoint>31.01728007 39.89542044</StartPoint>
+            <EndPoint>29.65878793 39.98834385</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="424">
+          <Segment12Core domain="0 1">
+            <StartPoint>29.65878793 39.98834385</StartPoint>
+            <EndPoint>28.32560194 39.71130461</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="427">
+          <Segment12Core domain="0 1">
+            <StartPoint>28.32560194 39.71130461</StartPoint>
+            <EndPoint>27.11659839 39.08484947</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="430">
+          <Segment12Core domain="0 1">
+            <StartPoint>27.11659839 39.08484947</StartPoint>
+            <EndPoint>26.12144355 38.15543972</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="433">
+          <Segment12Core domain="0 1">
+            <StartPoint>26.12144355 38.15543972</StartPoint>
+            <EndPoint>25.41394349 36.99200545</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="436">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.41394349 36.99200545</StartPoint>
+            <EndPoint>25.04657027 35.68083325</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="439">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.04657027 35.68083325</StartPoint>
+            <EndPoint>25.04657027 34.31916675</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="442">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.04657027 34.31916675</StartPoint>
+            <EndPoint>25.41394349 33.00799455</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="445">
+          <Segment12Core domain="0 1">
+            <StartPoint>25.41394349 33.00799455</StartPoint>
+            <EndPoint>26.12144355 31.84456028</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="448">
+          <Segment12Core domain="0 1">
+            <StartPoint>26.12144355 31.84456028</StartPoint>
+            <EndPoint>27.11659839 30.91515053</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="451">
+          <Segment12Core domain="0 1">
+            <StartPoint>27.11659839 30.91515053</StartPoint>
+            <EndPoint>28.32560194 30.28869539</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="454">
+          <Segment12Core domain="0 1">
+            <StartPoint>28.32560194 30.28869539</StartPoint>
+            <EndPoint>29.65878793 30.01165615</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="457">
+          <Segment12Core domain="0 1">
+            <StartPoint>29.65878793 30.01165615</StartPoint>
+            <EndPoint>31.01728007 30.10457956</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="460">
+          <Segment12Core domain="0 1">
+            <StartPoint>31.01728007 30.10457956</StartPoint>
+            <EndPoint>32.30032519 30.56057391</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="463">
+          <Segment12Core domain="0 1">
+            <StartPoint>32.30032519 30.56057391</StartPoint>
+            <EndPoint>33.41276572 31.34582018</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="466">
+          <Segment12Core domain="0 1">
+            <StartPoint>33.41276572 31.34582018</StartPoint>
+            <EndPoint>34.27209702 32.40208025</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="469">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.27209702 32.40208025</StartPoint>
+            <EndPoint>34.81458644 33.65101614</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="472">
+          <Segment12Core domain="0 1">
+            <StartPoint>34.81458644 33.65101614</StartPoint>
+            <EndPoint>35.00000000 35.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="522">
+          <Segment12Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000</StartPoint>
+            <EndPoint>74.81458644 36.34898386</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="525">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.81458644 36.34898386</StartPoint>
+            <EndPoint>74.27209702 37.59791975</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="528">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.27209702 37.59791975</StartPoint>
+            <EndPoint>73.41276572 38.65417982</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="531">
+          <Segment12Core domain="0 1">
+            <StartPoint>73.41276572 38.65417982</StartPoint>
+            <EndPoint>72.30032519 39.43942609</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="534">
+          <Segment12Core domain="0 1">
+            <StartPoint>72.30032519 39.43942609</StartPoint>
+            <EndPoint>71.01728007 39.89542044</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="537">
+          <Segment12Core domain="0 1">
+            <StartPoint>71.01728007 39.89542044</StartPoint>
+            <EndPoint>69.65878793 39.98834385</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="540">
+          <Segment12Core domain="0 1">
+            <StartPoint>69.65878793 39.98834385</StartPoint>
+            <EndPoint>68.32560194 39.71130461</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="543">
+          <Segment12Core domain="0 1">
+            <StartPoint>68.32560194 39.71130461</StartPoint>
+            <EndPoint>67.11659839 39.08484947</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="546">
+          <Segment12Core domain="0 1">
+            <StartPoint>67.11659839 39.08484947</StartPoint>
+            <EndPoint>66.12144355 38.15543972</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="549">
+          <Segment12Core domain="0 1">
+            <StartPoint>66.12144355 38.15543972</StartPoint>
+            <EndPoint>65.41394349 36.99200545</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="552">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.41394349 36.99200545</StartPoint>
+            <EndPoint>65.04657027 35.68083325</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="555">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.04657027 35.68083325</StartPoint>
+            <EndPoint>65.04657027 34.31916675</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="558">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.04657027 34.31916675</StartPoint>
+            <EndPoint>65.41394349 33.00799455</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="561">
+          <Segment12Core domain="0 1">
+            <StartPoint>65.41394349 33.00799455</StartPoint>
+            <EndPoint>66.12144355 31.84456028</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="564">
+          <Segment12Core domain="0 1">
+            <StartPoint>66.12144355 31.84456028</StartPoint>
+            <EndPoint>67.11659839 30.91515053</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="567">
+          <Segment12Core domain="0 1">
+            <StartPoint>67.11659839 30.91515053</StartPoint>
+            <EndPoint>68.32560194 30.28869539</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="570">
+          <Segment12Core domain="0 1">
+            <StartPoint>68.32560194 30.28869539</StartPoint>
+            <EndPoint>69.65878793 30.01165615</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="573">
+          <Segment12Core domain="0 1">
+            <StartPoint>69.65878793 30.01165615</StartPoint>
+            <EndPoint>71.01728007 30.10457956</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="576">
+          <Segment12Core domain="0 1">
+            <StartPoint>71.01728007 30.10457956</StartPoint>
+            <EndPoint>72.30032519 30.56057391</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="579">
+          <Segment12Core domain="0 1">
+            <StartPoint>72.30032519 30.56057391</StartPoint>
+            <EndPoint>73.41276572 31.34582018</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="582">
+          <Segment12Core domain="0 1">
+            <StartPoint>73.41276572 31.34582018</StartPoint>
+            <EndPoint>74.27209702 32.40208025</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="585">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.27209702 32.40208025</StartPoint>
+            <EndPoint>74.81458644 33.65101614</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="588">
+          <Segment12Core domain="0 1">
+            <StartPoint>74.81458644 33.65101614</StartPoint>
+            <EndPoint>75.00000000 35.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="602">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="605">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 -70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="608">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 -70.00000000</StartPoint>
+            <EndPoint>20.00000000 -70.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="611">
+          <Segment12Core domain="0 1">
+            <StartPoint>20.00000000 -70.00000000</StartPoint>
+            <EndPoint>20.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="625">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>6.28318531 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="628">
+          <Segment12Core domain="0 1">
+            <StartPoint>6.28318531 0.00000000</StartPoint>
+            <EndPoint>6.28318531 20.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="631">
+          <Segment12Core domain="0 1">
+            <StartPoint>6.28318531 20.00000000</StartPoint>
+            <EndPoint>0.00000000 20.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="634">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="648">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000</StartPoint>
+            <EndPoint>6.28318531 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="651">
+          <Segment12Core domain="0 1">
+            <StartPoint>6.28318531 0.00000000</StartPoint>
+            <EndPoint>6.28318531 20.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="654">
+          <Segment12Core domain="0 1">
+            <StartPoint>6.28318531 20.00000000</StartPoint>
+            <EndPoint>0.00000000 20.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+        <Segment12 id="657">
+          <Segment12Core domain="0 1">
+            <StartPoint>0.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000</EndPoint>
+          </Segment12Core>
+        </Segment12>
+      </Curve12Set>
+      <Curve13Set n="124">
+        <Segment13 id="21">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="24">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="27">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="30">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="44">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="47">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="50">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="53">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="67">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="70">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000 20.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="73">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000 20.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="76">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000 20.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="126">
+          <Segment13Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000 20.00000000</StartPoint>
+            <EndPoint>34.81458644 33.65101614 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="129">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.81458644 33.65101614 20.00000000</StartPoint>
+            <EndPoint>34.27209702 32.40208025 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="132">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.27209702 32.40208025 20.00000000</StartPoint>
+            <EndPoint>33.41276572 31.34582018 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="135">
+          <Segment13Core domain="0 1">
+            <StartPoint>33.41276572 31.34582018 20.00000000</StartPoint>
+            <EndPoint>32.30032519 30.56057391 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="138">
+          <Segment13Core domain="0 1">
+            <StartPoint>32.30032519 30.56057391 20.00000000</StartPoint>
+            <EndPoint>31.01728007 30.10457956 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="141">
+          <Segment13Core domain="0 1">
+            <StartPoint>31.01728007 30.10457956 20.00000000</StartPoint>
+            <EndPoint>29.65878793 30.01165615 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="144">
+          <Segment13Core domain="0 1">
+            <StartPoint>29.65878793 30.01165615 20.00000000</StartPoint>
+            <EndPoint>28.32560194 30.28869539 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="147">
+          <Segment13Core domain="0 1">
+            <StartPoint>28.32560194 30.28869539 20.00000000</StartPoint>
+            <EndPoint>27.11659839 30.91515053 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="150">
+          <Segment13Core domain="0 1">
+            <StartPoint>27.11659839 30.91515053 20.00000000</StartPoint>
+            <EndPoint>26.12144355 31.84456028 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="153">
+          <Segment13Core domain="0 1">
+            <StartPoint>26.12144355 31.84456028 20.00000000</StartPoint>
+            <EndPoint>25.41394349 33.00799455 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="156">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.41394349 33.00799455 20.00000000</StartPoint>
+            <EndPoint>25.04657027 34.31916675 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="159">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.04657027 34.31916675 20.00000000</StartPoint>
+            <EndPoint>25.04657027 35.68083325 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="162">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.04657027 35.68083325 20.00000000</StartPoint>
+            <EndPoint>25.41394349 36.99200545 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="165">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.41394349 36.99200545 20.00000000</StartPoint>
+            <EndPoint>26.12144355 38.15543972 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="168">
+          <Segment13Core domain="0 1">
+            <StartPoint>26.12144355 38.15543972 20.00000000</StartPoint>
+            <EndPoint>27.11659839 39.08484947 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="171">
+          <Segment13Core domain="0 1">
+            <StartPoint>27.11659839 39.08484947 20.00000000</StartPoint>
+            <EndPoint>28.32560194 39.71130461 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="174">
+          <Segment13Core domain="0 1">
+            <StartPoint>28.32560194 39.71130461 20.00000000</StartPoint>
+            <EndPoint>29.65878793 39.98834385 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="177">
+          <Segment13Core domain="0 1">
+            <StartPoint>29.65878793 39.98834385 20.00000000</StartPoint>
+            <EndPoint>31.01728007 39.89542044 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="180">
+          <Segment13Core domain="0 1">
+            <StartPoint>31.01728007 39.89542044 20.00000000</StartPoint>
+            <EndPoint>32.30032519 39.43942609 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="183">
+          <Segment13Core domain="0 1">
+            <StartPoint>32.30032519 39.43942609 20.00000000</StartPoint>
+            <EndPoint>33.41276572 38.65417982 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="186">
+          <Segment13Core domain="0 1">
+            <StartPoint>33.41276572 38.65417982 20.00000000</StartPoint>
+            <EndPoint>34.27209702 37.59791975 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="189">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.27209702 37.59791975 20.00000000</StartPoint>
+            <EndPoint>34.81458644 36.34898386 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="192">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.81458644 36.34898386 20.00000000</StartPoint>
+            <EndPoint>35.00000000 35.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="242">
+          <Segment13Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000 20.00000000</StartPoint>
+            <EndPoint>74.81458644 33.65101614 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="245">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.81458644 33.65101614 20.00000000</StartPoint>
+            <EndPoint>74.27209702 32.40208025 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="248">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.27209702 32.40208025 20.00000000</StartPoint>
+            <EndPoint>73.41276572 31.34582018 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="251">
+          <Segment13Core domain="0 1">
+            <StartPoint>73.41276572 31.34582018 20.00000000</StartPoint>
+            <EndPoint>72.30032519 30.56057391 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="254">
+          <Segment13Core domain="0 1">
+            <StartPoint>72.30032519 30.56057391 20.00000000</StartPoint>
+            <EndPoint>71.01728007 30.10457956 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="257">
+          <Segment13Core domain="0 1">
+            <StartPoint>71.01728007 30.10457956 20.00000000</StartPoint>
+            <EndPoint>69.65878793 30.01165615 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="260">
+          <Segment13Core domain="0 1">
+            <StartPoint>69.65878793 30.01165615 20.00000000</StartPoint>
+            <EndPoint>68.32560194 30.28869539 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="263">
+          <Segment13Core domain="0 1">
+            <StartPoint>68.32560194 30.28869539 20.00000000</StartPoint>
+            <EndPoint>67.11659839 30.91515053 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="266">
+          <Segment13Core domain="0 1">
+            <StartPoint>67.11659839 30.91515053 20.00000000</StartPoint>
+            <EndPoint>66.12144355 31.84456028 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="269">
+          <Segment13Core domain="0 1">
+            <StartPoint>66.12144355 31.84456028 20.00000000</StartPoint>
+            <EndPoint>65.41394349 33.00799455 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="272">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.41394349 33.00799455 20.00000000</StartPoint>
+            <EndPoint>65.04657027 34.31916675 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="275">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.04657027 34.31916675 20.00000000</StartPoint>
+            <EndPoint>65.04657027 35.68083325 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="278">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.04657027 35.68083325 20.00000000</StartPoint>
+            <EndPoint>65.41394349 36.99200545 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="281">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.41394349 36.99200545 20.00000000</StartPoint>
+            <EndPoint>66.12144355 38.15543972 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="284">
+          <Segment13Core domain="0 1">
+            <StartPoint>66.12144355 38.15543972 20.00000000</StartPoint>
+            <EndPoint>67.11659839 39.08484947 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="287">
+          <Segment13Core domain="0 1">
+            <StartPoint>67.11659839 39.08484947 20.00000000</StartPoint>
+            <EndPoint>68.32560194 39.71130461 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="290">
+          <Segment13Core domain="0 1">
+            <StartPoint>68.32560194 39.71130461 20.00000000</StartPoint>
+            <EndPoint>69.65878793 39.98834385 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="293">
+          <Segment13Core domain="0 1">
+            <StartPoint>69.65878793 39.98834385 20.00000000</StartPoint>
+            <EndPoint>71.01728007 39.89542044 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="296">
+          <Segment13Core domain="0 1">
+            <StartPoint>71.01728007 39.89542044 20.00000000</StartPoint>
+            <EndPoint>72.30032519 39.43942609 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="299">
+          <Segment13Core domain="0 1">
+            <StartPoint>72.30032519 39.43942609 20.00000000</StartPoint>
+            <EndPoint>73.41276572 38.65417982 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="302">
+          <Segment13Core domain="0 1">
+            <StartPoint>73.41276572 38.65417982 20.00000000</StartPoint>
+            <EndPoint>74.27209702 37.59791975 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="305">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.27209702 37.59791975 20.00000000</StartPoint>
+            <EndPoint>74.81458644 36.34898386 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="308">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.81458644 36.34898386 20.00000000</StartPoint>
+            <EndPoint>75.00000000 35.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="322">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="325">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="328">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000 20.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="331">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000 20.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="345">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 0.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 70.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="348">
+          <Segment13Core domain="0 1">
+            <StartPoint>0.00000000 70.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="351">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="354">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000 0.00000000</StartPoint>
+            <EndPoint>0.00000000 0.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="404">
+          <Segment13Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000 0.00000000</StartPoint>
+            <EndPoint>34.81458644 36.34898386 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="407">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.81458644 36.34898386 0.00000000</StartPoint>
+            <EndPoint>34.27209702 37.59791975 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="410">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.27209702 37.59791975 0.00000000</StartPoint>
+            <EndPoint>33.41276572 38.65417982 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="413">
+          <Segment13Core domain="0 1">
+            <StartPoint>33.41276572 38.65417982 0.00000000</StartPoint>
+            <EndPoint>32.30032519 39.43942609 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="416">
+          <Segment13Core domain="0 1">
+            <StartPoint>32.30032519 39.43942609 0.00000000</StartPoint>
+            <EndPoint>31.01728007 39.89542044 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="419">
+          <Segment13Core domain="0 1">
+            <StartPoint>31.01728007 39.89542044 0.00000000</StartPoint>
+            <EndPoint>29.65878793 39.98834385 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="422">
+          <Segment13Core domain="0 1">
+            <StartPoint>29.65878793 39.98834385 0.00000000</StartPoint>
+            <EndPoint>28.32560194 39.71130461 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="425">
+          <Segment13Core domain="0 1">
+            <StartPoint>28.32560194 39.71130461 0.00000000</StartPoint>
+            <EndPoint>27.11659839 39.08484947 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="428">
+          <Segment13Core domain="0 1">
+            <StartPoint>27.11659839 39.08484947 0.00000000</StartPoint>
+            <EndPoint>26.12144355 38.15543972 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="431">
+          <Segment13Core domain="0 1">
+            <StartPoint>26.12144355 38.15543972 0.00000000</StartPoint>
+            <EndPoint>25.41394349 36.99200545 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="434">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.41394349 36.99200545 0.00000000</StartPoint>
+            <EndPoint>25.04657027 35.68083325 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="437">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.04657027 35.68083325 0.00000000</StartPoint>
+            <EndPoint>25.04657027 34.31916675 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="440">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.04657027 34.31916675 0.00000000</StartPoint>
+            <EndPoint>25.41394349 33.00799455 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="443">
+          <Segment13Core domain="0 1">
+            <StartPoint>25.41394349 33.00799455 0.00000000</StartPoint>
+            <EndPoint>26.12144355 31.84456028 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="446">
+          <Segment13Core domain="0 1">
+            <StartPoint>26.12144355 31.84456028 0.00000000</StartPoint>
+            <EndPoint>27.11659839 30.91515053 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="449">
+          <Segment13Core domain="0 1">
+            <StartPoint>27.11659839 30.91515053 0.00000000</StartPoint>
+            <EndPoint>28.32560194 30.28869539 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="452">
+          <Segment13Core domain="0 1">
+            <StartPoint>28.32560194 30.28869539 0.00000000</StartPoint>
+            <EndPoint>29.65878793 30.01165615 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="455">
+          <Segment13Core domain="0 1">
+            <StartPoint>29.65878793 30.01165615 0.00000000</StartPoint>
+            <EndPoint>31.01728007 30.10457956 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="458">
+          <Segment13Core domain="0 1">
+            <StartPoint>31.01728007 30.10457956 0.00000000</StartPoint>
+            <EndPoint>32.30032519 30.56057391 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="461">
+          <Segment13Core domain="0 1">
+            <StartPoint>32.30032519 30.56057391 0.00000000</StartPoint>
+            <EndPoint>33.41276572 31.34582018 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="464">
+          <Segment13Core domain="0 1">
+            <StartPoint>33.41276572 31.34582018 0.00000000</StartPoint>
+            <EndPoint>34.27209702 32.40208025 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="467">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.27209702 32.40208025 0.00000000</StartPoint>
+            <EndPoint>34.81458644 33.65101614 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="470">
+          <Segment13Core domain="0 1">
+            <StartPoint>34.81458644 33.65101614 0.00000000</StartPoint>
+            <EndPoint>35.00000000 35.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="520">
+          <Segment13Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000 0.00000000</StartPoint>
+            <EndPoint>74.81458644 36.34898386 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="523">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.81458644 36.34898386 0.00000000</StartPoint>
+            <EndPoint>74.27209702 37.59791975 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="526">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.27209702 37.59791975 0.00000000</StartPoint>
+            <EndPoint>73.41276572 38.65417982 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="529">
+          <Segment13Core domain="0 1">
+            <StartPoint>73.41276572 38.65417982 0.00000000</StartPoint>
+            <EndPoint>72.30032519 39.43942609 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="532">
+          <Segment13Core domain="0 1">
+            <StartPoint>72.30032519 39.43942609 0.00000000</StartPoint>
+            <EndPoint>71.01728007 39.89542044 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="535">
+          <Segment13Core domain="0 1">
+            <StartPoint>71.01728007 39.89542044 0.00000000</StartPoint>
+            <EndPoint>69.65878793 39.98834385 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="538">
+          <Segment13Core domain="0 1">
+            <StartPoint>69.65878793 39.98834385 0.00000000</StartPoint>
+            <EndPoint>68.32560194 39.71130461 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="541">
+          <Segment13Core domain="0 1">
+            <StartPoint>68.32560194 39.71130461 0.00000000</StartPoint>
+            <EndPoint>67.11659839 39.08484947 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="544">
+          <Segment13Core domain="0 1">
+            <StartPoint>67.11659839 39.08484947 0.00000000</StartPoint>
+            <EndPoint>66.12144355 38.15543972 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="547">
+          <Segment13Core domain="0 1">
+            <StartPoint>66.12144355 38.15543972 0.00000000</StartPoint>
+            <EndPoint>65.41394349 36.99200545 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="550">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.41394349 36.99200545 0.00000000</StartPoint>
+            <EndPoint>65.04657027 35.68083325 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="553">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.04657027 35.68083325 0.00000000</StartPoint>
+            <EndPoint>65.04657027 34.31916675 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="556">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.04657027 34.31916675 0.00000000</StartPoint>
+            <EndPoint>65.41394349 33.00799455 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="559">
+          <Segment13Core domain="0 1">
+            <StartPoint>65.41394349 33.00799455 0.00000000</StartPoint>
+            <EndPoint>66.12144355 31.84456028 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="562">
+          <Segment13Core domain="0 1">
+            <StartPoint>66.12144355 31.84456028 0.00000000</StartPoint>
+            <EndPoint>67.11659839 30.91515053 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="565">
+          <Segment13Core domain="0 1">
+            <StartPoint>67.11659839 30.91515053 0.00000000</StartPoint>
+            <EndPoint>68.32560194 30.28869539 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="568">
+          <Segment13Core domain="0 1">
+            <StartPoint>68.32560194 30.28869539 0.00000000</StartPoint>
+            <EndPoint>69.65878793 30.01165615 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="571">
+          <Segment13Core domain="0 1">
+            <StartPoint>69.65878793 30.01165615 0.00000000</StartPoint>
+            <EndPoint>71.01728007 30.10457956 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="574">
+          <Segment13Core domain="0 1">
+            <StartPoint>71.01728007 30.10457956 0.00000000</StartPoint>
+            <EndPoint>72.30032519 30.56057391 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="577">
+          <Segment13Core domain="0 1">
+            <StartPoint>72.30032519 30.56057391 0.00000000</StartPoint>
+            <EndPoint>73.41276572 31.34582018 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="580">
+          <Segment13Core domain="0 1">
+            <StartPoint>73.41276572 31.34582018 0.00000000</StartPoint>
+            <EndPoint>74.27209702 32.40208025 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="583">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.27209702 32.40208025 0.00000000</StartPoint>
+            <EndPoint>74.81458644 33.65101614 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="586">
+          <Segment13Core domain="0 1">
+            <StartPoint>74.81458644 33.65101614 0.00000000</StartPoint>
+            <EndPoint>75.00000000 35.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="600">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000 20.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="603">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 0.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="606">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000 0.00000000</StartPoint>
+            <EndPoint>100.00000000 70.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="609">
+          <Segment13Core domain="0 1">
+            <StartPoint>100.00000000 70.00000000 20.00000000</StartPoint>
+            <EndPoint>100.00000000 0.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="623">
+          <Segment13Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000 0.00000000</StartPoint>
+            <EndPoint>35.00000000 35.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="626">
+          <Segment13Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000 0.00000000</StartPoint>
+            <EndPoint>35.00000000 35.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="629">
+          <Segment13Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000 20.00000000</StartPoint>
+            <EndPoint>35.00000000 35.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="632">
+          <Segment13Core domain="0 1">
+            <StartPoint>35.00000000 35.00000000 20.00000000</StartPoint>
+            <EndPoint>35.00000000 35.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="646">
+          <Segment13Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000 0.00000000</StartPoint>
+            <EndPoint>75.00000000 35.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="649">
+          <Segment13Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000 0.00000000</StartPoint>
+            <EndPoint>75.00000000 35.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="652">
+          <Segment13Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000 20.00000000</StartPoint>
+            <EndPoint>75.00000000 35.00000000 20.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+        <Segment13 id="655">
+          <Segment13Core domain="0 1">
+            <StartPoint>75.00000000 35.00000000 20.00000000</StartPoint>
+            <EndPoint>75.00000000 35.00000000 0.00000000</EndPoint>
+          </Segment13Core>
+        </Segment13>
+      </Curve13Set>
+      <SurfaceSet n="8">
+        <Plane23 id="11">
+          <Plane23Core scaleU="1" scaleV="1">
+            <Origin>0.00000000 0.00000000 0.00000000</Origin>
+            <DirU>0.00000000 0.00000000 1.00000000</DirU>
+            <DirV>0.00000000 -1.00000000 0.00000000</DirV>
+          </Plane23Core>
+        </Plane23>
+        <Plane23 id="34">
+          <Plane23Core scaleU="1" scaleV="1">
+            <Origin>0.00000000 0.00000000 0.00000000</Origin>
+            <DirU>0.00000000 0.00000000 1.00000000</DirU>
+            <DirV>1.00000000 0.00000000 -0.00000000</DirV>
+          </Plane23Core>
+        </Plane23>
+        <Plane23 id="57">
+          <Plane23Core scaleU="1" scaleV="1">
+            <Origin>0.00000000 0.00000000 20.00000000</Origin>
+            <DirU>1.00000000 0.00000000 -0.00000000</DirU>
+            <DirV>-0.00000000 1.00000000 0.00000000</DirV>
+          </Plane23Core>
+        </Plane23>
+        <Plane23 id="312">
+          <Plane23Core scaleU="1" scaleV="1">
+            <Origin>0.00000000 70.00000000 0.00000000</Origin>
+            <DirU>0.00000000 0.00000000 1.00000000</DirU>
+            <DirV>1.00000000 0.00000000 -0.00000000</DirV>
+          </Plane23Core>
+        </Plane23>
+        <Plane23 id="335">
+          <Plane23Core scaleU="1" scaleV="1">
+            <Origin>0.00000000 0.00000000 0.00000000</Origin>
+            <DirU>1.00000000 0.00000000 -0.00000000</DirU>
+            <DirV>-0.00000000 1.00000000 0.00000000</DirV>
+          </Plane23Core>
+        </Plane23>
+        <Plane23 id="590">
+          <Plane23Core scaleU="1" scaleV="1">
+            <Origin>100.00000000 0.00000000 0.00000000</Origin>
+            <DirU>0.00000000 0.00000000 1.00000000</DirU>
+            <DirV>0.00000000 -1.00000000 0.00000000</DirV>
+          </Plane23Core>
+        </Plane23>
+        <Cylinder23 id="613">
+          <Cylinder23Core scaleU="1" scaleV="1">
+            <AxisPoint>30.00000000 35.00000000 0.00000000</AxisPoint>
+            <Direction>0.00000000 0.00000000 1.00000000</Direction>
+            <DirBeg>1.00000000 0.00000000 -0.00000000</DirBeg>
+            <DomainAngle>0.00000000 6.28318531</DomainAngle>
+            <Diameter>10.00000000</Diameter>
+            <Length>20.00000000</Length>
+          </Cylinder23Core>
+        </Cylinder23>
+        <Cylinder23 id="636">
+          <Cylinder23Core scaleU="1" scaleV="1">
+            <AxisPoint>70.00000000 35.00000000 0.00000000</AxisPoint>
+            <Direction>0.00000000 0.00000000 1.00000000</Direction>
+            <DirBeg>1.00000000 0.00000000 -0.00000000</DirBeg>
+            <DomainAngle>0.00000000 6.28318531</DomainAngle>
+            <Diameter>10.00000000</Diameter>
+            <Length>20.00000000</Length>
+          </Cylinder23Core>
+        </Cylinder23>
+      </SurfaceSet>
+    </GeometrySet>
+    <TopologySet>
+      <VertexSet n="124">
+        <Vertex id="14">
+          <Point>
+            <Id>13</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="16">
+          <Point>
+            <Id>15</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="18">
+          <Point>
+            <Id>17</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="20">
+          <Point>
+            <Id>19</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="37">
+          <Point>
+            <Id>36</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="39">
+          <Point>
+            <Id>38</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="41">
+          <Point>
+            <Id>40</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="43">
+          <Point>
+            <Id>42</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="60">
+          <Point>
+            <Id>59</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="62">
+          <Point>
+            <Id>61</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="64">
+          <Point>
+            <Id>63</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="66">
+          <Point>
+            <Id>65</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="81">
+          <Point>
+            <Id>80</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="83">
+          <Point>
+            <Id>82</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="85">
+          <Point>
+            <Id>84</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="87">
+          <Point>
+            <Id>86</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="89">
+          <Point>
+            <Id>88</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="91">
+          <Point>
+            <Id>90</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="93">
+          <Point>
+            <Id>92</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="95">
+          <Point>
+            <Id>94</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="97">
+          <Point>
+            <Id>96</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="99">
+          <Point>
+            <Id>98</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="101">
+          <Point>
+            <Id>100</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="103">
+          <Point>
+            <Id>102</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="105">
+          <Point>
+            <Id>104</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="107">
+          <Point>
+            <Id>106</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="109">
+          <Point>
+            <Id>108</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="111">
+          <Point>
+            <Id>110</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="113">
+          <Point>
+            <Id>112</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="115">
+          <Point>
+            <Id>114</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="117">
+          <Point>
+            <Id>116</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="119">
+          <Point>
+            <Id>118</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="121">
+          <Point>
+            <Id>120</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="123">
+          <Point>
+            <Id>122</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="125">
+          <Point>
+            <Id>124</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="197">
+          <Point>
+            <Id>196</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="199">
+          <Point>
+            <Id>198</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="201">
+          <Point>
+            <Id>200</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="203">
+          <Point>
+            <Id>202</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="205">
+          <Point>
+            <Id>204</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="207">
+          <Point>
+            <Id>206</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="209">
+          <Point>
+            <Id>208</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="211">
+          <Point>
+            <Id>210</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="213">
+          <Point>
+            <Id>212</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="215">
+          <Point>
+            <Id>214</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="217">
+          <Point>
+            <Id>216</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="219">
+          <Point>
+            <Id>218</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="221">
+          <Point>
+            <Id>220</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="223">
+          <Point>
+            <Id>222</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="225">
+          <Point>
+            <Id>224</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="227">
+          <Point>
+            <Id>226</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="229">
+          <Point>
+            <Id>228</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="231">
+          <Point>
+            <Id>230</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="233">
+          <Point>
+            <Id>232</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="235">
+          <Point>
+            <Id>234</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="237">
+          <Point>
+            <Id>236</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="239">
+          <Point>
+            <Id>238</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="241">
+          <Point>
+            <Id>240</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="315">
+          <Point>
+            <Id>314</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="317">
+          <Point>
+            <Id>316</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="319">
+          <Point>
+            <Id>318</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="321">
+          <Point>
+            <Id>320</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="338">
+          <Point>
+            <Id>337</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="340">
+          <Point>
+            <Id>339</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="342">
+          <Point>
+            <Id>341</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="344">
+          <Point>
+            <Id>343</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="359">
+          <Point>
+            <Id>358</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="361">
+          <Point>
+            <Id>360</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="363">
+          <Point>
+            <Id>362</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="365">
+          <Point>
+            <Id>364</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="367">
+          <Point>
+            <Id>366</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="369">
+          <Point>
+            <Id>368</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="371">
+          <Point>
+            <Id>370</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="373">
+          <Point>
+            <Id>372</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="375">
+          <Point>
+            <Id>374</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="377">
+          <Point>
+            <Id>376</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="379">
+          <Point>
+            <Id>378</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="381">
+          <Point>
+            <Id>380</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="383">
+          <Point>
+            <Id>382</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="385">
+          <Point>
+            <Id>384</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="387">
+          <Point>
+            <Id>386</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="389">
+          <Point>
+            <Id>388</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="391">
+          <Point>
+            <Id>390</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="393">
+          <Point>
+            <Id>392</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="395">
+          <Point>
+            <Id>394</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="397">
+          <Point>
+            <Id>396</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="399">
+          <Point>
+            <Id>398</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="401">
+          <Point>
+            <Id>400</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="403">
+          <Point>
+            <Id>402</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="475">
+          <Point>
+            <Id>474</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="477">
+          <Point>
+            <Id>476</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="479">
+          <Point>
+            <Id>478</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="481">
+          <Point>
+            <Id>480</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="483">
+          <Point>
+            <Id>482</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="485">
+          <Point>
+            <Id>484</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="487">
+          <Point>
+            <Id>486</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="489">
+          <Point>
+            <Id>488</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="491">
+          <Point>
+            <Id>490</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="493">
+          <Point>
+            <Id>492</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="495">
+          <Point>
+            <Id>494</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="497">
+          <Point>
+            <Id>496</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="499">
+          <Point>
+            <Id>498</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="501">
+          <Point>
+            <Id>500</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="503">
+          <Point>
+            <Id>502</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="505">
+          <Point>
+            <Id>504</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="507">
+          <Point>
+            <Id>506</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="509">
+          <Point>
+            <Id>508</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="511">
+          <Point>
+            <Id>510</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="513">
+          <Point>
+            <Id>512</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="515">
+          <Point>
+            <Id>514</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="517">
+          <Point>
+            <Id>516</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="519">
+          <Point>
+            <Id>518</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="593">
+          <Point>
+            <Id>592</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="595">
+          <Point>
+            <Id>594</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="597">
+          <Point>
+            <Id>596</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="599">
+          <Point>
+            <Id>598</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="616">
+          <Point>
+            <Id>615</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="618">
+          <Point>
+            <Id>617</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="620">
+          <Point>
+            <Id>619</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="622">
+          <Point>
+            <Id>621</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="639">
+          <Point>
+            <Id>638</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="641">
+          <Point>
+            <Id>640</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="643">
+          <Point>
+            <Id>642</Id>
+          </Point>
+        </Vertex>
+        <Vertex id="645">
+          <Point>
+            <Id>644</Id>
+          </Point>
+        </Vertex>
+      </VertexSet>
+      <EdgeSet n="124">
+        <Edge id="22">
+          <Curve>
+            <Id>21</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>14</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>16</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="25">
+          <Curve>
+            <Id>24</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>16</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>18</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="28">
+          <Curve>
+            <Id>27</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>18</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>20</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="31">
+          <Curve>
+            <Id>30</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>20</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>14</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="45">
+          <Curve>
+            <Id>44</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>37</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>39</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="48">
+          <Curve>
+            <Id>47</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>39</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>41</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="51">
+          <Curve>
+            <Id>50</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>41</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>43</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="54">
+          <Curve>
+            <Id>53</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>43</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>37</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="68">
+          <Curve>
+            <Id>67</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>60</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>62</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="71">
+          <Curve>
+            <Id>70</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>62</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>64</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="74">
+          <Curve>
+            <Id>73</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>64</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>66</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="77">
+          <Curve>
+            <Id>76</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>66</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>60</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="127">
+          <Curve>
+            <Id>126</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>81</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>83</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="130">
+          <Curve>
+            <Id>129</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>83</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>85</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="133">
+          <Curve>
+            <Id>132</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>85</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>87</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="136">
+          <Curve>
+            <Id>135</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>87</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>89</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="139">
+          <Curve>
+            <Id>138</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>89</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>91</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="142">
+          <Curve>
+            <Id>141</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>91</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>93</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="145">
+          <Curve>
+            <Id>144</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>93</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>95</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="148">
+          <Curve>
+            <Id>147</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>95</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>97</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="151">
+          <Curve>
+            <Id>150</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>97</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>99</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="154">
+          <Curve>
+            <Id>153</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>99</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>101</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="157">
+          <Curve>
+            <Id>156</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>101</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>103</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="160">
+          <Curve>
+            <Id>159</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>103</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>105</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="163">
+          <Curve>
+            <Id>162</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>105</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>107</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="166">
+          <Curve>
+            <Id>165</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>107</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>109</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="169">
+          <Curve>
+            <Id>168</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>109</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>111</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="172">
+          <Curve>
+            <Id>171</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>111</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>113</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="175">
+          <Curve>
+            <Id>174</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>113</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>115</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="178">
+          <Curve>
+            <Id>177</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>115</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>117</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="181">
+          <Curve>
+            <Id>180</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>117</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>119</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="184">
+          <Curve>
+            <Id>183</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>119</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>121</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="187">
+          <Curve>
+            <Id>186</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>121</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>123</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="190">
+          <Curve>
+            <Id>189</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>123</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>125</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="193">
+          <Curve>
+            <Id>192</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>125</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>81</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="243">
+          <Curve>
+            <Id>242</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>197</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>199</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="246">
+          <Curve>
+            <Id>245</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>199</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>201</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="249">
+          <Curve>
+            <Id>248</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>201</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>203</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="252">
+          <Curve>
+            <Id>251</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>203</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>205</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="255">
+          <Curve>
+            <Id>254</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>205</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>207</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="258">
+          <Curve>
+            <Id>257</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>207</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>209</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="261">
+          <Curve>
+            <Id>260</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>209</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>211</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="264">
+          <Curve>
+            <Id>263</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>211</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>213</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="267">
+          <Curve>
+            <Id>266</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>213</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>215</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="270">
+          <Curve>
+            <Id>269</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>215</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>217</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="273">
+          <Curve>
+            <Id>272</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>217</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>219</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="276">
+          <Curve>
+            <Id>275</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>219</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>221</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="279">
+          <Curve>
+            <Id>278</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>221</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>223</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="282">
+          <Curve>
+            <Id>281</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>223</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>225</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="285">
+          <Curve>
+            <Id>284</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>225</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>227</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="288">
+          <Curve>
+            <Id>287</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>227</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>229</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="291">
+          <Curve>
+            <Id>290</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>229</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>231</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="294">
+          <Curve>
+            <Id>293</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>231</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>233</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="297">
+          <Curve>
+            <Id>296</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>233</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>235</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="300">
+          <Curve>
+            <Id>299</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>235</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>237</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="303">
+          <Curve>
+            <Id>302</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>237</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>239</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="306">
+          <Curve>
+            <Id>305</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>239</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>241</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="309">
+          <Curve>
+            <Id>308</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>241</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>197</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="323">
+          <Curve>
+            <Id>322</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>315</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>317</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="326">
+          <Curve>
+            <Id>325</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>317</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>319</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="329">
+          <Curve>
+            <Id>328</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>319</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>321</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="332">
+          <Curve>
+            <Id>331</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>321</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>315</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="346">
+          <Curve>
+            <Id>345</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>338</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>340</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="349">
+          <Curve>
+            <Id>348</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>340</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>342</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="352">
+          <Curve>
+            <Id>351</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>342</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>344</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="355">
+          <Curve>
+            <Id>354</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>344</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>338</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="405">
+          <Curve>
+            <Id>404</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>359</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>361</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="408">
+          <Curve>
+            <Id>407</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>361</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>363</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="411">
+          <Curve>
+            <Id>410</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>363</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>365</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="414">
+          <Curve>
+            <Id>413</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>365</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>367</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="417">
+          <Curve>
+            <Id>416</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>367</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>369</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="420">
+          <Curve>
+            <Id>419</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>369</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>371</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="423">
+          <Curve>
+            <Id>422</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>371</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>373</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="426">
+          <Curve>
+            <Id>425</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>373</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>375</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="429">
+          <Curve>
+            <Id>428</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>375</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>377</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="432">
+          <Curve>
+            <Id>431</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>377</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>379</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="435">
+          <Curve>
+            <Id>434</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>379</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>381</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="438">
+          <Curve>
+            <Id>437</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>381</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>383</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="441">
+          <Curve>
+            <Id>440</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>383</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>385</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="444">
+          <Curve>
+            <Id>443</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>385</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>387</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="447">
+          <Curve>
+            <Id>446</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>387</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>389</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="450">
+          <Curve>
+            <Id>449</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>389</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>391</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="453">
+          <Curve>
+            <Id>452</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>391</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>393</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="456">
+          <Curve>
+            <Id>455</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>393</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>395</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="459">
+          <Curve>
+            <Id>458</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>395</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>397</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="462">
+          <Curve>
+            <Id>461</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>397</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>399</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="465">
+          <Curve>
+            <Id>464</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>399</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>401</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="468">
+          <Curve>
+            <Id>467</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>401</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>403</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="471">
+          <Curve>
+            <Id>470</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>403</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>359</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="521">
+          <Curve>
+            <Id>520</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>475</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>477</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="524">
+          <Curve>
+            <Id>523</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>477</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>479</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="527">
+          <Curve>
+            <Id>526</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>479</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>481</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="530">
+          <Curve>
+            <Id>529</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>481</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>483</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="533">
+          <Curve>
+            <Id>532</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>483</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>485</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="536">
+          <Curve>
+            <Id>535</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>485</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>487</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="539">
+          <Curve>
+            <Id>538</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>487</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>489</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="542">
+          <Curve>
+            <Id>541</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>489</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>491</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="545">
+          <Curve>
+            <Id>544</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>491</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>493</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="548">
+          <Curve>
+            <Id>547</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>493</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>495</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="551">
+          <Curve>
+            <Id>550</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>495</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>497</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="554">
+          <Curve>
+            <Id>553</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>497</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>499</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="557">
+          <Curve>
+            <Id>556</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>499</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>501</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="560">
+          <Curve>
+            <Id>559</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>501</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>503</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="563">
+          <Curve>
+            <Id>562</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>503</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>505</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="566">
+          <Curve>
+            <Id>565</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>505</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>507</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="569">
+          <Curve>
+            <Id>568</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>507</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>509</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="572">
+          <Curve>
+            <Id>571</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>509</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>511</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="575">
+          <Curve>
+            <Id>574</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>511</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>513</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="578">
+          <Curve>
+            <Id>577</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>513</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>515</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="581">
+          <Curve>
+            <Id>580</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>515</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>517</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="584">
+          <Curve>
+            <Id>583</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>517</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>519</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="587">
+          <Curve>
+            <Id>586</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>519</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>475</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="601">
+          <Curve>
+            <Id>600</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>593</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>595</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="604">
+          <Curve>
+            <Id>603</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>595</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>597</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="607">
+          <Curve>
+            <Id>606</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>597</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>599</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="610">
+          <Curve>
+            <Id>609</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>599</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>593</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="624">
+          <Curve>
+            <Id>623</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>616</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>618</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="627">
+          <Curve>
+            <Id>626</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>618</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>620</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="630">
+          <Curve>
+            <Id>629</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>620</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>622</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="633">
+          <Curve>
+            <Id>632</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>622</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>616</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="647">
+          <Curve>
+            <Id>646</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>639</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>641</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="650">
+          <Curve>
+            <Id>649</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>641</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>643</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="653">
+          <Curve>
+            <Id>652</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>643</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>645</Id>
+          </VertexEnd>
+        </Edge>
+        <Edge id="656">
+          <Curve>
+            <Id>655</Id>
+          </Curve>
+          <VertexBeg>
+            <Id>645</Id>
+          </VertexBeg>
+          <VertexEnd>
+            <Id>639</Id>
+          </VertexEnd>
+        </Edge>
+      </EdgeSet>
+      <LoopSet n="12">
+        <Loop id="12" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>22</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>23</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>25</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>26</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>28</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>29</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>31</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>32</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="35" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>45</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>46</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>48</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>49</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>51</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>52</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>54</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>55</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="58" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>68</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>69</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>71</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>72</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>74</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>75</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>77</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>78</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="79" form="INNER">
+          <CoEdges n="23">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>127</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>128</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>130</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>131</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>133</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>134</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>136</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>137</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>139</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>140</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>142</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>143</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>145</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>146</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>148</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>149</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>151</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>152</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>154</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>155</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>157</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>158</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>160</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>161</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>163</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>164</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>166</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>167</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>169</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>170</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>172</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>173</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>175</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>176</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>178</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>179</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>181</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>182</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>184</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>185</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>187</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>188</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>190</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>191</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>193</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>194</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="195" form="INNER">
+          <CoEdges n="23">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>243</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>244</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>246</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>247</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>249</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>250</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>252</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>253</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>255</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>256</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>258</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>259</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>261</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>262</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>264</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>265</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>267</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>268</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>270</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>271</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>273</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>274</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>276</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>277</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>279</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>280</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>282</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>283</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>285</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>286</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>288</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>289</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>291</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>292</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>294</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>295</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>297</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>298</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>300</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>301</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>303</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>304</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>306</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>307</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>309</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>310</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="313" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>323</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>324</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>326</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>327</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>329</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>330</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>332</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>333</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="336" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>346</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>347</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>349</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>350</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>352</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>353</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>355</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>356</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="357" form="INNER">
+          <CoEdges n="23">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>405</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>406</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>408</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>409</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>411</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>412</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>414</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>415</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>417</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>418</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>420</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>421</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>423</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>424</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>426</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>427</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>429</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>430</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>432</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>433</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>435</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>436</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>438</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>439</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>441</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>442</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>444</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>445</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>447</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>448</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>450</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>451</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>453</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>454</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>456</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>457</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>459</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>460</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>462</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>463</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>465</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>466</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>468</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>469</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>471</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>472</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="473" form="INNER">
+          <CoEdges n="23">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>521</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>522</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>524</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>525</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>527</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>528</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>530</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>531</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>533</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>534</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>536</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>537</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>539</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>540</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>542</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>543</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>545</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>546</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>548</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>549</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>551</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>552</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>554</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>555</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>557</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>558</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>560</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>561</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>563</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>564</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>566</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>567</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>569</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>570</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>572</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>573</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>575</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>576</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>578</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>579</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>581</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>582</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>584</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>585</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>587</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>588</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="591" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>601</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>602</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>604</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>605</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>607</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>608</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>610</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>611</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="614" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>624</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>625</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>627</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>628</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>630</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>631</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>633</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>634</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+        <Loop id="637" form="OUTER">
+          <CoEdges n="4">
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>647</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>648</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>650</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>651</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>653</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>654</Id>
+              </Curve12>
+            </CoEdge>
+            <CoEdge>
+              <EdgeOriented turned="false">
+                <Id>656</Id>
+              </EdgeOriented>
+              <Curve12>
+                <Id>657</Id>
+              </Curve12>
+            </CoEdge>
+          </CoEdges>
+        </Loop>
+      </LoopSet>
+      <FaceSet n="8">
+        <Face id="33" turned="true">
+          <Surface>
+            <Id>11</Id>
+          </Surface>
+          <LoopIds n="1">
+            <Id>12</Id>
+          </LoopIds>
+        </Face>
+        <Face id="56" turned="true">
+          <Surface>
+            <Id>34</Id>
+          </Surface>
+          <LoopIds n="1">
+            <Id>35</Id>
+          </LoopIds>
+        </Face>
+        <Face id="311" turned="false">
+          <Surface>
+            <Id>57</Id>
+          </Surface>
+          <LoopIds n="3">
+            <Id>58</Id>
+            <Id>79</Id>
+            <Id>195</Id>
+          </LoopIds>
+        </Face>
+        <Face id="334" turned="false">
+          <Surface>
+            <Id>312</Id>
+          </Surface>
+          <LoopIds n="1">
+            <Id>313</Id>
+          </LoopIds>
+        </Face>
+        <Face id="589" turned="true">
+          <Surface>
+            <Id>335</Id>
+          </Surface>
+          <LoopIds n="3">
+            <Id>336</Id>
+            <Id>357</Id>
+            <Id>473</Id>
+          </LoopIds>
+        </Face>
+        <Face id="612" turned="false">
+          <Surface>
+            <Id>590</Id>
+          </Surface>
+          <LoopIds n="1">
+            <Id>591</Id>
+          </LoopIds>
+        </Face>
+        <Face id="635" turned="true">
+          <Surface>
+            <Id>613</Id>
+          </Surface>
+          <LoopIds n="1">
+            <Id>614</Id>
+          </LoopIds>
+        </Face>
+        <Face id="658" turned="true">
+          <Surface>
+            <Id>636</Id>
+          </Surface>
+          <LoopIds n="1">
+            <Id>637</Id>
+          </LoopIds>
+        </Face>
+      </FaceSet>
+      <ShellSet n="1">
+        <Shell id="701" form="OUTER">
+          <FaceIds n="8">
+            <Id>33</Id>
+            <Id>56</Id>
+            <Id>311</Id>
+            <Id>334</Id>
+            <Id>589</Id>
+            <Id>612</Id>
+            <Id>635</Id>
+            <Id>658</Id>
+          </FaceIds>
+        </Shell>
+      </ShellSet>
+      <BodySet n="1">
+        <Body id="702">
+          <ShellIds n="1">
+            <Id>701</Id>
+          </ShellIds>
+        </Body>
+      </BodySet>
+    </TopologySet>
+    <PartSet n="1">
+      <Part id="703" label="SYN-01">
+        <Name>Precision Two-Hole Mounting Plate</Name>
+        <BodyIds n="1">
+          <Id>702</Id>
+        </BodyIds>
+      </Part>
+    </PartSet>
+    <RootPart>
+      <Id>703</Id>
+    </RootPart>
+  </Product>
+</QIFDocument>

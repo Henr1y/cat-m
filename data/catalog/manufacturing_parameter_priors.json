@@ -1,0 +1,135 @@
+{
+  "schema": "BIT-Manufacturing-Parameter-Priors/1.0",
+  "status": "source_grounded_research_priors_not_process_capability",
+  "checked_on": "2026-08-25",
+  "governance": {
+    "precedence": [
+      "current_machine_calibration_or_measurement",
+      "released_nc_program_and_shop_process_sheet",
+      "exact_machine_and_tool_product_data",
+      "enterprise_historical_process_data",
+      "peer_reviewed_or_handbook_prior",
+      "llm_assumed_prior"
+    ],
+    "required_fields": ["value_or_distribution", "unit", "source_id", "applicability", "confidence"],
+    "rule": "A catalogue limit or manufacturer starting value is never treated as measured machine accuracy or certified process capability."
+  },
+  "machine_resources": [
+    {
+      "machine_id": "haas_vf2",
+      "configuration": "standard 3-axis VF-2, 40 taper, inline direct drive",
+      "capacity_limits": {
+        "spindle_max_rpm": {"value": 8100, "unit": "rpm"},
+        "spindle_power_kw": {"value": 22.4, "unit": "kW"},
+        "spindle_max_torque_nm": {"value": 122.0, "at_rpm": 2000, "unit": "N*m"},
+        "max_cutting_feed_mm_min": {"value": 16500, "unit": "mm/min"},
+        "axis_travel_mm": {"x": 762, "y": 406, "z": 508, "unit": "mm"}
+      },
+      "source_id": "haas_vf2_official_specs",
+      "applicability": "capacity and feasibility checks for the exact standard configuration; options must be re-identified",
+      "confidence": "manufacturer_verified",
+      "missing_for_error_prediction": [
+        "axis_positioning_error_map",
+        "axis_straightness_and_angular_error_map",
+        "axis_squareness",
+        "spindle_error_motion",
+        "thermal_state_model",
+        "dynamic_compliance"
+      ]
+    }
+  ],
+  "tool_product_priors": [
+    {
+      "tool_family_id": "kennametal_gomill_pro_square_4flute_kcu20",
+      "material_group": "P0 steel",
+      "operation": "side_milling",
+      "engagement_limits": {"radial_ae_over_d": 0.4, "axial_ap": "Ap1Max"},
+      "cutting_speed_m_min": {"min": 150, "start": 175, "max": 200},
+      "feed_per_tooth_mm_by_diameter_mm": {
+        "2": 0.014, "3": 0.021, "4": 0.028, "5": 0.036, "6": 0.044,
+        "8": 0.060, "10": 0.072, "12": 0.083, "14": 0.092, "16": 0.101,
+        "18": 0.108, "20": 0.114, "25": 0.124
+      },
+      "slotting_adjustment": {"feed_multiplier": 0.8, "axial_ap_over_d": 1.0},
+      "source_id": "kennametal_gomill_pro_application_data",
+      "applicability": "exact GOmill PRO/KCU20 tool family, P0 material group and stated engagement under ideal conditions",
+      "confidence": "manufacturer_product_specific",
+      "warnings": [
+        "Reduce ae by 30 percent for the longest-reach tools.",
+        "Machine stiffness, holder, runout, coolant and actual material hardness still require validation."
+      ]
+    }
+  ],
+  "deterministic_formulas": [
+    {
+      "formula_id": "milling_spindle_speed",
+      "equation": "n_rpm = vc_m_min * 1000 / (pi * cutting_diameter_mm)",
+      "source_id": "sandvik_milling_formulas_metric"
+    },
+    {
+      "formula_id": "milling_table_feed",
+      "equation": "vf_mm_min = fz_mm_tooth * n_rpm * effective_teeth",
+      "source_id": "sandvik_milling_formulas_metric"
+    },
+    {
+      "formula_id": "milling_material_removal_rate",
+      "equation": "q_cm3_min = axial_depth_mm * radial_engagement_mm * vf_mm_min / 1000",
+      "source_id": "sandvik_milling_formulas_metric"
+    },
+    {
+      "formula_id": "milling_net_power",
+      "equation": "pc_kw = radial_engagement_mm * axial_depth_mm * vf_mm_min * specific_cutting_force_n_mm2 / 60000000",
+      "source_id": "sandvik_milling_formulas_metric"
+    },
+    {
+      "formula_id": "milling_torque",
+      "equation": "mc_nm = pc_kw * 30000 / (pi * n_rpm)",
+      "source_id": "sandvik_milling_formulas_metric"
+    }
+  ],
+  "machine_error_model": {
+    "linear_axis_error_families": [
+      "linear_positioning",
+      "horizontal_straightness",
+      "vertical_straightness",
+      "pitch",
+      "yaw",
+      "roll"
+    ],
+    "inter_axis_errors": ["xy_squareness", "xz_squareness", "yz_squareness"],
+    "nominal_three_axis_volumetric_dof": 21,
+    "source_ids": ["renishaw_carto_volumetric_compensation", "nist_machine_tool_calibration_2023"],
+    "applicability": "schema for measured calibration maps; no numeric error is invented when calibration data are absent",
+    "confidence": "measurement_model_high_numeric_values_missing"
+  },
+  "systematic_error_priors": [
+    {
+      "mechanism": "machine_geometric_error",
+      "model": "homogeneous_transform_or_measured_volumetric_error_map",
+      "required_parameters": ["axis_positions", "linear_error_maps", "angular_error_maps", "squareness"],
+      "fallback": "bounded_assumed_prior_flagged_not_calibrated",
+      "source_id": "nist_machine_tool_calibration_2023"
+    },
+    {
+      "mechanism": "machine_thermal_error",
+      "model": "temperature_state_regression_or_thermo_mechanical_model",
+      "required_parameters": ["temperature_sensors", "warmup_time", "ambient_temperature", "spindle_duty"],
+      "fallback": "zero_mean_with_explicit_unmodelled_risk",
+      "source_id": "nist_machine_tool_thermal_issues_2012"
+    },
+    {
+      "mechanism": "tool_deflection",
+      "model": "cutting_force_plus_tool_holder_compliance",
+      "required_parameters": ["tool_diameter", "tool_overhang", "elastic_modulus", "cutting_force_or_specific_force", "ap", "ae", "fz"],
+      "fallback": "literature_bounded_cantilever_surrogate",
+      "source_id": "tool_deflection_compensation_2011"
+    },
+    {
+      "mechanism": "fixture_and_datum_error",
+      "model": "small_displacement_transform_plus_fixture_compliance",
+      "required_parameters": ["locator_positions", "locator_error", "clamp_positions", "clamp_force", "workpiece_stiffness"],
+      "fallback": "setup_shared_pose_and_low_order_form_prior",
+      "source_id": "unified_machining_error_framework_2008"
+    }
+  ]
+}

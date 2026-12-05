@@ -1,0 +1,48 @@
+CAT-M v5 | Windows x64 private laboratory pilot
+================================================
+This guide is for the server operator. Testers only need a browser, the public client certificate bundle and the shared lab login. The offline Rules workflow includes Python, CAD libraries, neural weights, the Caddy gateway and the built React website. GitHub, Conda and Node.js are optional for this installation.
+
+1. Transfer and extract
+   Copy CAT-M-v5-Private-Pilot-Windows-x64.zip to a Windows x64 machine with PowerShell 5.1 or later and Windows tar.exe. Allow at least 12 GB of free space for installation and additional space for studies. Use a short, permanent local folder, for example C:\CATM5. Use a dedicated Windows user for the pilot if that computer already has another CAT-M installation. Gateway settings are stored per Windows user.
+   Compare the SHA256 with the value supplied by the sender:
+     Get-FileHash -Algorithm SHA256 .\CAT-M-v5-Private-Pilot-Windows-x64.zip
+   From the folder containing the ZIP, extract to a NEW directory:
+     New-Item -ItemType Directory -Path C:\CATM5 -ErrorAction Stop
+     tar.exe -xf .\CAT-M-v5-Private-Pilot-Windows-x64.zip -C C:\CATM5
+   Check that C:\CATM5\Install-Server.cmd and C:\CATM5\runtime-win64.tar.gz exist. The installer unpacks the runtime. Keep the extracted directory in its final location.
+
+2. Start the website
+   On the server, run ipconfig and note the IPv4 address of the LAN adapter reachable from your invited testers. On the first tester's PC, obtain its approved IPv4 address as seen by the server. For VPN access ask the lab administrator for the permitted VPN client range.
+   Open Windows PowerShell as administrator under the Windows account that will run CAT-M:
+     Set-Location C:\CATM5
+     .\Install-Server.cmd
+   At the first prompt enter the SERVER IPv4 address. At the second prompt enter the approved CLIENT address as a /32 CIDR, e.g. 192.168.40.27/32, or the approved lab/VPN subnet. Replace the example with the actual address. The installer uses HTTPS port 8444 and loopback backend port 7862, configures the scoped firewall rule and tests the gateway before reporting readiness. Wait for the printed HTTPS URL and client bundle path.
+   For non-default ports, supply explicit values after checking they are available:
+     .\Install-Server.cmd -Address 192.168.40.10 -AllowedSubnet 192.168.40.27/32 -Port 9443 -BackendPort 7863
+   Replace both example addresses. Keep the backend on loopback. Keep the gateway inside the approved lab network or VPN.
+
+3. Connect the first tester
+   Run Show-Lab-Access.cmd on the SERVER desktop to view the login privately. Deliver the password separately to invited testers. Send them ONLY the generated tmp\lab-client-... folder and confirm its public CA SHA256 via a trusted channel. Keep the deployment ZIP, server keys and %LOCALAPPDATA%\CAT-M-Lab on the server/operator side.
+   On the tester's Windows PC open PowerShell in the received client folder:
+     Get-FileHash -Algorithm SHA256 .\cat-m-lab-root.crt
+     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\trust_lab_certificate.ps1
+   Check the hash before running the trust helper. Open the exact HTTPS address shown by the installer. The browser should require the lab login. Members share runs, results and cancellation access. Use models approved for sharing.
+
+4. Run an acceptance case
+   Open Upload & Cases, choose Rules / Rule baseline in the execution-mode selector, and start a new CTC-01 example run. Alternatively upload the matching STEP AP242 and QIF files from data\samples. Wait for completed in Runs and open that run. Inspect the CAPP route, 3D surface and virtual metrology. Save one permissible process change in the route editor and compare the revision with its parent. The clean pilot opens with fresh run history. Historical archive results and paper experiment tables are kept on the research workstation.
+   For an authenticated engineering check on the installed server:
+     Set-Location C:\CATM5
+     .\runtime\python.exe scripts\verify_lab_deployment.py
+   Verify connectivity separately from the tester's machine. These are software deployment tests. Scientific accuracy requires separate validation.
+
+5. Optional LLM mode
+   Rule baseline works offline. For LLM runs, copy .env.example to .env on the server only, using a fresh file, and edit the selected provider's settings and authorized key locally. Keep CAT_M_LAB_TOKEN empty when using the supplied gateway-only login and verifier. The provider receives the request context. Confirm the permitted data and API budget before using private models.
+   Stop and restart the pilot after changing settings. Never send .env, server private keys or raw server state to testers.
+
+6. Restart, stop and troubleshoot
+   Startup runs after the installing Windows user signs in. Keep the server powered and awake. To stop, run Stop-Lab-Server.cmd and wait for shutdown; an active calculation can be interrupted. To start again, repeat step 2 with the same installation path, Windows user, address and network scope.
+   If ports are occupied, use the explicit port options in step 2. For an incomplete runtime extraction, use a fresh installation directory. If the server works locally but testers cannot connect, confirm the actual client/VPN address, approved firewall scope and network routing. If certificate trust fails, verify the URL and use the public client bundle from this server.
+   With the deploying account, inspect %LOCALAPPDATA%\CAT-M-Lab\backend.log and gateway.log locally. Never share raw logs or the private state directory. New job data live in outputs\runs inside this installation.
+   To close network access after the test, stop the server and run this in an elevated PowerShell:
+     Disable-NetFirewallRule -Name CAT-M-Lab-HTTPS
+   To disable sign-in autostart, remove the CAT-M Lab Server shortcut from shell:startup for the deploying Windows user.

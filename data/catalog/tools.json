@@ -1,0 +1,74 @@
+[
+  {
+    "id": "indexable_face_mill",
+    "name": "可转位面铣刀",
+    "tool_family": "milling",
+    "supported_processes": ["rough_milling", "finish_milling"],
+    "selection_fields": ["直径", "齿数", "主偏角", "刀片槽型", "材料组", "悬伸"],
+    "surface_signature": "周期性刀齿轨迹；刀片轴向跳动会形成多峰纹理",
+    "source": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf"
+  },
+  {
+    "id": "solid_carbide_end_mill",
+    "name": "整体硬质合金立铣刀",
+    "tool_family": "milling",
+    "supported_processes": ["rough_milling", "finish_milling", "groove_milling"],
+    "selection_fields": ["直径", "刃数", "螺旋角", "刃长", "圆角半径", "涂层", "材料组"],
+    "surface_signature": "侧壁螺旋刃纹、底面走刀纹；悬伸和径向吃刀量影响让刀",
+    "source": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf"
+  },
+  {
+    "id": "ball_nose_end_mill",
+    "name": "球头立铣刀",
+    "tool_family": "freeform milling",
+    "supported_processes": ["finish_milling"],
+    "selection_fields": ["球头直径", "刃数", "步距", "倾角", "刀路方向", "跳动"],
+    "surface_signature": "由步距、球头半径、每齿进给和刀轴姿态共同形成扇贝/周期纹理",
+    "source": "https://doi.org/10.3390/ma17071533"
+  },
+  {
+    "id": "twist_drill",
+    "name": "麻花钻/可转位钻",
+    "tool_family": "holemaking",
+    "supported_processes": ["drilling"],
+    "selection_fields": ["直径", "长径比", "顶角", "横刃", "内冷", "材料组"],
+    "surface_signature": "螺旋进给纹、入口毛刺/出口崩边；偏摆和排屑影响孔轴线",
+    "source": "https://www.secotools.com/article/seco_holemaking_solutions_51298dc"
+  },
+  {
+    "id": "machine_reamer",
+    "name": "机用铰刀",
+    "tool_family": "hole finishing",
+    "supported_processes": ["reaming"],
+    "selection_fields": ["直径公差", "刃数", "切入角", "槽型", "冷却", "预孔余量"],
+    "surface_signature": "细密轴向/螺旋纹；跳动、积屑瘤与余量不均会造成喇叭口和多棱",
+    "source": "https://www.secotools.com/article/seco_reaming_solutions"
+  },
+  {
+    "id": "chamfer_mill",
+    "name": "定心钻/倒角刀/锪钻候选族",
+    "tool_family": "edge finishing",
+    "supported_processes": ["spot_drilling", "chamfer_milling"],
+    "selection_fields": ["角度", "有效直径", "刃数", "刀尖跳动", "材料组"],
+    "surface_signature": "环形或周向刀纹；跳动会导致倒角宽度周期变化",
+    "source": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf"
+  },
+  {
+    "id": "grinding_wheel",
+    "name": "平面磨削砂轮",
+    "tool_family": "abrasive",
+    "supported_processes": ["surface_grinding"],
+    "selection_fields": ["磨料", "粒度", "硬度", "组织", "结合剂", "线速度", "修整参数"],
+    "surface_signature": "沿磨削方向的随机磨粒划痕叠加砂轮/系统振动波纹",
+    "source": "https://doi.org/10.1016/j.procir.2018.03.087"
+  },
+  {
+    "id": "honing_stone",
+    "name": "珩磨条",
+    "tool_family": "abrasive hole finishing",
+    "supported_processes": ["honing"],
+    "selection_fields": ["磨料", "粒度", "结合剂", "压力", "旋转速度", "往复速度", "交叉角"],
+    "surface_signature": "两组交叉网纹；参数漂移会改变交叉角、平台比例和储油谷",
+    "source": "https://www.iso.org/standard/74591.html"
+  }
+]

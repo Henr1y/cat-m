@@ -1,0 +1,124 @@
+[
+  {
+    "source_id": "sandvik_milling_formulas_metric",
+    "authority_type": "manufacturer_technical_formula",
+    "url": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf",
+    "supports": ["milling_formula", "spindle_speed", "table_feed", "mrr", "power", "torque"],
+    "allowed_use": "deterministic formula with complete units and variables",
+    "forbidden_claim": "universal process capability",
+    "checked_on": "2026-08-14"
+  },
+  {
+    "source_id": "seco_average_chip_thickness",
+    "authority_type": "manufacturer_technical_guidance",
+    "url": "https://www.secotools.se/article/the_role_of_average_chip_thickness_in_milling_oper_22d4386",
+    "supports": ["chip_thickness", "engagement", "cutting_force", "tool_life", "vibration"],
+    "allowed_use": "qualitative process constraint and candidate adjustment",
+    "forbidden_claim": "product-independent numeric guarantee",
+    "checked_on": "2026-08-14"
+  },
+  {
+    "source_id": "kennametal_harvi_ii_te_application_data",
+    "authority_type": "product_specific_application_data",
+    "url": "https://www.kennametal.com/content/dam/final/kennametal/docs/application-data/harvi-ii-te/harvi-ii-te-application-data_en.pdf",
+    "supports": ["product_specific_cutting_speed", "feed_per_tooth", "side_milling", "slotting"],
+    "allowed_use": "candidate starting window only when tool family, diameter, material and operation match",
+    "forbidden_claim": "transfer to another tool family or machine without validation",
+    "checked_on": "2026-08-14"
+  },
+  {
+    "source_id": "nist_feature_based_process_planning",
+    "authority_type": "government_primary_publication",
+    "url": "https://www.nist.gov/publications/feature-based-process-planning-based-step",
+    "supports": ["STEP", "STEP-NC", "manufacturing_feature", "process_planning_language"],
+    "allowed_use": "CAPP information-model and feature-workingstep evidence",
+    "forbidden_claim": "current commercial standard certification",
+    "checked_on": "2026-08-14"
+  },
+  {
+    "source_id": "aagnet_rcim_2024",
+    "authority_type": "peer_reviewed_primary_research",
+    "doi": "10.1016/j.rcim.2023.102661",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0736584523001369",
+    "supports": ["gAAG", "semantic_segmentation", "instance_segmentation", "bottom_face_segmentation"],
+    "allowed_use": "AF recognition architecture and evidence semantics",
+    "forbidden_claim": "domain-independent feature correctness",
+    "checked_on": "2026-08-14"
+  },
+  {
+    "source_id": "sms_multistage_procir_2020",
+    "authority_type": "peer_reviewed_primary_research",
+    "doi": "10.1016/j.procir.2020.05.178",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2212827120309446",
+    "supports": ["Skin_Model_Shapes", "multi_stage_manufacturing", "in_process_geometry", "error_accumulation"],
+    "allowed_use": "SMS process-stage and evidence-boundary design",
+    "forbidden_claim": "measurement validation without observations",
+    "checked_on": "2026-08-14"
+  },
+  {
+    "source_id": "haas_vf2_official_specs",
+    "authority_type": "manufacturer_machine_specification",
+    "url": "https://www.haascnc.com/machines/vertical-mills/vf-series/models/small/vf-2.html",
+    "supports": ["machine_capacity", "spindle_speed", "spindle_power", "spindle_torque", "axis_travel", "cutting_feed_limit"],
+    "allowed_use": "resource feasibility and capacity limits for the identified standard configuration",
+    "forbidden_claim": "positioning accuracy, volumetric accuracy or process capability without current calibration",
+    "checked_on": "2026-08-25"
+  },
+  {
+    "source_id": "kennametal_gomill_pro_application_data",
+    "authority_type": "product_specific_application_data",
+    "url": "https://www.kennametal.com/content/dam/final/kennametal/docs/application-data/gomillpro/gomill-pro-application-data_en.pdf",
+    "supports": ["material_specific_cutting_speed", "diameter_specific_feed_per_tooth", "side_milling", "slotting", "engagement_limit"],
+    "allowed_use": "starting parameters only for the matching GOmill PRO tool, material group and engagement",
+    "forbidden_claim": "generic milling parameters or guaranteed surface accuracy",
+    "checked_on": "2026-08-25"
+  },
+  {
+    "source_id": "renishaw_carto_volumetric_compensation",
+    "authority_type": "manufacturer_metrology_guidance",
+    "url": "https://www.renishaw.com/en/carto-add-ons--24159",
+    "supports": ["linear_error", "straightness", "angular_error", "roll", "squareness", "volumetric_compensation"],
+    "allowed_use": "machine-error schema and calibration-data requirements",
+    "forbidden_claim": "numeric error values for a machine that has not been measured",
+    "checked_on": "2026-08-25"
+  },
+  {
+    "source_id": "nist_machine_tool_calibration_2023",
+    "authority_type": "government_peer_reviewed_publication",
+    "doi": "10.1016/j.ijmachtools.2023.104017",
+    "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+    "supports": ["machine_calibration", "kinematic_error", "geometric_error", "thermal_error", "load_error", "volumetric_error", "uncertainty"],
+    "allowed_use": "machine-error taxonomy, calibration and uncertainty model architecture",
+    "forbidden_claim": "machine-specific numeric errors without calibration data",
+    "checked_on": "2026-08-25"
+  },
+  {
+    "source_id": "nist_machine_tool_thermal_issues_2012",
+    "authority_type": "government_peer_reviewed_publication",
+    "url": "https://www.nist.gov/publications/thermal-issues-machine-tools",
+    "supports": ["machine_thermal_error", "temperature_measurement", "FEM", "NC_compensation"],
+    "allowed_use": "thermal-error mechanism selection and required observations",
+    "forbidden_claim": "universal thermal drift magnitude",
+    "checked_on": "2026-08-25"
+  },
+  {
+    "source_id": "tool_deflection_compensation_2011",
+    "authority_type": "peer_reviewed_primary_research",
+    "doi": "10.1016/j.ijmachtools.2011.01.009",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0890695511000228",
+    "supports": ["tool_deflection", "machine_geometric_error", "tool_path_compensation"],
+    "allowed_use": "tool-deflection and geometric-error mechanism architecture",
+    "forbidden_claim": "transfer of reported improvement to an unvalidated machine and part",
+    "checked_on": "2026-08-25"
+  },
+  {
+    "source_id": "unified_machining_error_framework_2008",
+    "authority_type": "peer_reviewed_primary_research",
+    "doi": "10.1016/j.ijmachtools.2008.03.014",
+    "url": "https://www.sciencedirect.com/science/article/pii/S089069550800062X",
+    "supports": ["machine_error", "fixture_error", "datum_error", "differential_motion_model"],
+    "allowed_use": "unified tool-workpiece relative error and fixture feedback architecture",
+    "forbidden_claim": "validated numeric prediction without case-specific inputs",
+    "checked_on": "2026-08-25"
+  }
+]

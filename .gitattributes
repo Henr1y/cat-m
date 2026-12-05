@@ -1,0 +1,3 @@
+/data/** -text
+/web/vendor/model-viewer.min.js -text
+/tools/web_assets/model-viewer.min.js -text

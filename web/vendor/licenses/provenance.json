@@ -1,0 +1,8 @@
+{
+  "package": "@google/model-viewer",
+  "version": "3.5.0",
+  "source": "https://registry.npmjs.org/@google/model-viewer/-/model-viewer-3.5.0.tgz",
+  "asset_sha256": "8923739c8c1b4a02dd9c8cf66da5c2a448235cb5e49e439dd7bbba944ba4fbe1",
+  "match": "exact_tarball_asset_bytes",
+  "review_date": "2026-11-10"
+}

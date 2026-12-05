@@ -1,0 +1,199 @@
+{
+  "schema": "BIT-NIST-Benchmark-Provenance/1.0",
+  "ap242_source": "NIST MBE PMI Validation and Conformance Testing public STEP AP242 files (https://www.nist.gov/ctl/smart-connected-systems-division/smart-connected-manufacturing-systems-group/mbe-pmi-0)",
+  "qif_source": "QIF Community NISTmodels QIF 3.0 MBD samples (https://github.com/QualityInformationFramework/qif-community/tree/master/samples/NISTmodels)",
+  "cases": [
+    {
+      "case_id": "CTC-01",
+      "input_mode": "ap242_qif_paired",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ctc_01_asme1_ap242-e1.stp",
+          "bytes": 396445,
+          "sha256": "85a5752da05f53c456ca3a9e038c90358e1d5a3141d1f0d6e5f0970f2356e821"
+        },
+        {
+          "kind": "qif",
+          "path": "nist/nist_ctc_01_asme1_ap242.qif",
+          "bytes": 788906,
+          "sha256": "4b4bb6472d3d17799f0d1f7aa72c2d87ec5d9df7ac49dc07b4368cd97e52f3ae"
+        }
+      ]
+    },
+    {
+      "case_id": "CTC-02",
+      "input_mode": "ap242_only",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ctc_02_asme1_ap242-e2.stp",
+          "bytes": 1981342,
+          "sha256": "99a0a2079ddeb64d05c2432cbe931fa17c89da60d8b0bcb0b11bd0ed94fa2e68"
+        }
+      ]
+    },
+    {
+      "case_id": "CTC-03",
+      "input_mode": "ap242_qif_paired",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ctc_03_asme1_ap242-e2.stp",
+          "bytes": 673846,
+          "sha256": "196b665776e759282f80fc8fb27d7bceb995df77cf78b7ce48347535a4d6cb5f"
+        },
+        {
+          "kind": "qif",
+          "path": "nist/nist_ctc_03_asme1_ap242.qif",
+          "bytes": 1170059,
+          "sha256": "5263309c49fb236f4b17fa0ba727bd9a4b50caecbd2ec99b7f59a5e6eae1cd74"
+        }
+      ]
+    },
+    {
+      "case_id": "CTC-04",
+      "input_mode": "ap242_only",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ctc_04_asme1_ap242-e1.stp",
+          "bytes": 1287291,
+          "sha256": "20b43b54ce25d4ed17cff794084c406e831c687f5b62471d3371eef33669e355"
+        }
+      ]
+    },
+    {
+      "case_id": "CTC-05",
+      "input_mode": "ap242_qif_paired",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ctc_05_asme1_ap242-e1.stp",
+          "bytes": 878030,
+          "sha256": "59bbc09a34621c03106e4c1b2a5bc909fdb67463117c16c4965ee7a6fe5c1521"
+        },
+        {
+          "kind": "qif",
+          "path": "nist/nist_ctc_05_asme1_ap242.qif",
+          "bytes": 1174420,
+          "sha256": "ee3fd750ca1f117f34cfd8d731e64a787d3f9813ccc8804fea37e85b34a5600e"
+        }
+      ]
+    },
+    {
+      "case_id": "FTC-06",
+      "input_mode": "ap242_qif_paired",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ftc_06_asme1_ap242-e2.stp",
+          "bytes": 1971192,
+          "sha256": "b87afb7f25adc0d44d12e182209d50f0b085b533c0742fb8ffd58f4c87403447"
+        },
+        {
+          "kind": "qif",
+          "path": "nist/nist_ftc_06_asme1_ap242.qif",
+          "bytes": 3156282,
+          "sha256": "86c599c63de8356fa8e11e8707b143ada7ba1a1de53cd845dd22f6787dfe07bd"
+        }
+      ]
+    },
+    {
+      "case_id": "FTC-07",
+      "input_mode": "ap242_only",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ftc_07_asme1_ap242-e2.stp",
+          "bytes": 1478375,
+          "sha256": "aa8115c12e12a99cc439477cbfd222916f9ec629fbb3c9002b18e0c264c9a892"
+        }
+      ]
+    },
+    {
+      "case_id": "FTC-08",
+      "input_mode": "ap242_qif_paired",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ftc_08_asme1_ap242-e2.stp",
+          "bytes": 4722264,
+          "sha256": "7b9283b4288d152fd181d76c39285d7c79fbba34fda1e14a41ac4a983f6d68b3"
+        },
+        {
+          "kind": "qif",
+          "path": "nist/nist_ftc_08_asme1_ap242-1.qif",
+          "bytes": 2011655,
+          "sha256": "69dc7c2102fb72dc928eb87481051da8632b0f8edcf5f4ad6104e0bf151f8083"
+        }
+      ]
+    },
+    {
+      "case_id": "FTC-09",
+      "input_mode": "ap242_qif_paired",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ftc_09_asme1_ap242-e1.stp",
+          "bytes": 6109836,
+          "sha256": "f1215fe15a78085a9fa78dd81714caf774b59071be92580b04ebfdc19f52a1bd"
+        },
+        {
+          "kind": "qif",
+          "path": "nist/nist_ftc_09_asme1_ap242.qif",
+          "bytes": 1802603,
+          "sha256": "1001d51967f607d0d58aada6f8ee939725d2546558872ca0ba7c37787eb9ddc2"
+        }
+      ]
+    },
+    {
+      "case_id": "FTC-10",
+      "input_mode": "ap242_only",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ftc_10_asme1_ap242-e2.stp",
+          "bytes": 1879881,
+          "sha256": "9d7711f48e81831c5d1838fdac5c11c0de1aa9b61f3c1d67930a7638b3b25e69"
+        }
+      ]
+    },
+    {
+      "case_id": "FTC-11",
+      "input_mode": "ap242_only",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_ftc_11_asme1_ap242-e2.stp",
+          "bytes": 1946454,
+          "sha256": "20a92edf514ae0989d556f9c7b9f065aed741cfbb361b7fe4cb7938a1eb5c232"
+        }
+      ]
+    },
+    {
+      "case_id": "STC-07",
+      "input_mode": "ap242_only",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_stc_07_asme1_ap242-e3.stp",
+          "bytes": 1945387,
+          "sha256": "2dddf9b8894bc241f7ffddf3dc4502baa3d49c374e8784039d14b86473d54832"
+        }
+      ]
+    },
+    {
+      "case_id": "STC-10",
+      "input_mode": "ap242_only",
+      "files": [
+        {
+          "kind": "ap242",
+          "path": "nist/nist_stc_10_asme1_ap242-e2.stp",
+          "bytes": 4875056,
+          "sha256": "fba4f46cab1ce1402362038036884631b4a41afe1c9efc5681d358c39db7ed5f"
+        }
+      ]
+    }
+  ]
+}

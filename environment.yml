@@ -1,0 +1,14 @@
+name: cat-m
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pythonocc-core=7.5.1
+  - occt=7.5.1
+  - occwl=2.0.2
+  - libdeflate=1.14
+  - pip
+  - pip:
+      - dgl==1.1.0
+      - -e .[test,neural]
+# Windows DGL and occwl must match PyTorch/Python. See docs/deployment.md.

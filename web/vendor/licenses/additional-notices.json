@@ -1,0 +1,15 @@
+{
+  "review_date": "2026-11-10",
+  "files": [
+    {
+      "file": "three-MIT.txt",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/r163/LICENSE",
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    {
+      "file": "lit-BSD-3-Clause.txt",
+      "source": "https://raw.githubusercontent.com/lit/lit/main/LICENSE",
+      "sha256": "c94b94b40b85a5083dea825ae844b1cedb40dd425685362c135e143265dd6cd4"
+    }
+  ]
+}

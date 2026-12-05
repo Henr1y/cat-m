@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CAT-M · Computer-Aided Tolerancing for Manufacturing</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/file-controls.css">
+  <script type="module" src="/static/vendor/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="/static/review.css">
+  <script defer src="/static/review.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+<header class="masthead"><a class="brand" href="#workspace">CAT-M<span>Research workspace</span></a><nav aria-label="Main navigation">
+  <a href="#workspace" data-page="workspace">Workspace</a><a href="#examples" data-page="examples">Examples</a>
+  <a href="#runs" data-page="runs">Runs</a><a href="#about" data-page="about">Method</a>
+</nav><span class="version">v4.0 · AP242 + QIF</span></header>
+<main>
+<div class="heading"><p class="eyebrow">DESIGN · MANUFACTURING · QUALITY</p>
+<h1>Computer-Aided Tolerancing<br>for Manufacturing</h1>
+<p class="lead">Connect design and quality semantics to process planning, predictive surface variation and tolerance assessment.</p></div>
+<div class="method-strip" aria-label="Technical route"><span>01 <b>AP242 + QIF</b></span><i>→</i><span>02 <b>Feature evidence</b></span><i>→</i><span>03 <b>Process plan</b></span><i>→</i><span>04 <b>Predictive SMS</b></span><i>→</i><span>05 <b>Virtual metrology</b></span></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<section id="workspace" class="page">
+<div class="section-head"><div><p class="eyebrow">NEW ANALYSIS</p><h2>Build a paired-input study</h2></div><span class="tag">Both inputs required</span></div>
+<div class="workspace-grid"><form id="run-form" class="panel">
+  <h3>Model inputs</h3><p class="muted">Supply matching files for the same part. Geometric and semantic consistency are checked during analysis.</p>
+  <div class="file-grid"><label class="file-box"><span class="file-index">A</span><strong>STEP AP242</strong><small>Nominal geometry, design PMI &amp; datums</small><span class="file-control"><span class="file-button">Choose file</span><span class="file-name">No file selected</span><input name="ap242" type="file" accept=".step,.stp,.p21" required></span><small>STEP · STP · P21 / up to 500 MiB</small></label>
+  <label class="file-box"><span class="file-index">B</span><strong>QIF MBD</strong><small>Quality features, characteristics &amp; datums</small><span class="file-control"><span class="file-button">Choose file</span><span class="file-name">No file selected</span><input name="qif" type="file" accept=".qif,.xml" required></span><small>QIF 3.x · XML / up to 250 MiB</small></label></div>
+  <h3>Manufacturing context</h3><label>Material<input type="text" name="material" maxlength="500" placeholder="e.g. Aluminum 6061-T6"></label>
+  <label>Manufacturing conditions<textarea name="notes" maxlength="8000" rows="3" placeholder="Available equipment, tooling, batch size or process constraints"></textarea></label>
+  <label>Planning mode<select name="execution_mode" id="execution-mode"><option value="llm">DeepSeek-V4.1-Flash · evidence-constrained planning</option><option value="rules">Rule baseline · no LLM inference</option></select></label>
+  <p id="model-status" class="muted"></p><button type="submit" class="primary" id="submit-button">Run paired analysis <span>→</span></button>
+</form><aside class="panel aside"><p class="eyebrow">STUDY CONTRACT</p><h3>From requirements to evidence</h3><dl><dt>Design authority</dt><dd>STEP AP242</dd><dt>Quality semantics</dt><dd>QIF MBD</dd><dt>Surface model</dt><dd>Final-operation empirical prediction</dd><dt>Evaluation</dt><dd>Virtual metrology on the physical SMS</dd></dl><div class="rule"></div><h3>Explore an existing study</h3><p class="muted">Open archived paired examples instantly, or use their inputs to start a new run.</p><a class="button secondary" href="#examples">Browse examples</a><p class="footnote">Predictions support research and process review. They do not certify physical conformance or machine capability.</p></aside></div>
+</section>
+<section id="examples" class="page" hidden><div class="section-head"><div><p class="eyebrow">REFERENCE STUDIES</p><h2>Paired AP242–QIF examples</h2></div><span class="tag">Immutable archive</span></div><p class="muted">Previously generated results are preserved. Rerunning an example creates a separate study.</p><div id="example-grid" class="example-grid"></div></section>
+<section id="runs" class="page" hidden><div class="section-head"><div><p class="eyebrow">COMPUTATION HISTORY</p><h2>Analysis runs</h2></div><button class="secondary" id="refresh-runs">Refresh</button></div><p class="muted">Long analyses run in an isolated background process. You can leave this page and return using the run URL.</p><div id="run-list"></div></section>
+<section id="result" class="page" hidden><div class="section-head"><div><p class="eyebrow" id="result-eyebrow">STUDY RESULTS</p><h2 id="result-title"></h2></div><a class="button secondary" href="#runs">All runs</a></div><div id="progress-panel" class="panel" hidden></div><div id="result-content"></div></section>
+<section id="about" class="page" hidden><div class="section-head"><div><p class="eyebrow">METHOD &amp; BOUNDARIES</p><h2>An auditable engineering workflow</h2></div></div><article class="panel prose"><h3>Paired design and quality evidence</h3><p>AP242 supplies nominal geometry and authoritative design requirements. QIF supplies structured quality features and characteristics. The complete method requires both and associates their surface identities before planning.</p><h3>Feature-constrained process planning</h3><p>AAGNet fragments are consolidated and checked against B-Rep geometry and QIF metrology semantics. Only eligible features enter bounded routes. Evidence retrieval supports the planner; deterministic materialization and auditing preserve source identities.</p><h3>Empirical predictive surfaces</h3><p>The final surface-generating operation selects documented form, waviness and roughness priors. Systematic fields and seeded spatially correlated residuals are applied along nominal normals. Uncovered faces remain unmodelled nominal surfaces.</p><h3>Tolerance assessment</h3><p>Virtual metrology uses physical-scale coordinates. Display magnification and smoothing do not change the metrology input. Design tolerances remain fixed, failures remain visible and no automatic amplitude reduction is used to manufacture a passing result.</p><h3>Research scope</h3><p>Single-solid prismatic parts and the supported machining feature families are the initial scope. Toolpath verification, certified capability, physical measurements and complete multi-stage machining simulation require additional evidence. Single-input experiments are available only through the separate research runner.</p></article></section>
+</main><footer><span>CAT-M · Computer-Aided Tolerancing for Manufacturing</span><span>Traceable evidence. Explicit assumptions. Reproducible studies.</span></footer>
+</body></html>

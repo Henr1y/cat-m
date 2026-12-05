@@ -1,0 +1,38 @@
+[
+  {
+    "id": "precision_machine_vise",
+    "name": "精密机用平口钳 + 平行垫铁",
+    "applicable_parts": ["prismatic"],
+    "supported_setups": ["3-2-1", "primary-secondary-tertiary datum"],
+    "capability_note": "适合中小型棱柱件首道/翻面加工；软爪、定位销和夹紧变形必须按零件验证",
+    "source": "夹具方案候选；实验室资产与软爪图纸待绑定",
+    "verification_status": "candidate_requires_fixture_engineer_approval"
+  },
+  {
+    "id": "modular_3_2_1_fixture",
+    "name": "模块化 3-2-1 定位夹具",
+    "applicable_parts": ["prismatic"],
+    "supported_setups": ["primary-secondary-tertiary datum", "multi-face milling"],
+    "capability_note": "显式实现主基准、方向基准和止转基准，适合位置度/方向公差驱动的装夹研究",
+    "source": "通用夹具设计原则；具体定位元件与夹紧力待设计",
+    "verification_status": "candidate_requires_fixture_engineer_approval"
+  },
+  {
+    "id": "angle_plate_fixture",
+    "name": "角铁/立式侧面加工夹具",
+    "applicable_parts": ["prismatic"],
+    "supported_setups": ["side-face machining"],
+    "capability_note": "用于侧面特征和正交基准加工；需校核刀具可达性、重心与夹具干涉",
+    "source": "通用候选方案",
+    "verification_status": "candidate_requires_fixture_engineer_approval"
+  },
+  {
+    "id": "expanding_mandrel",
+    "name": "精密胀套/心轴定位",
+    "applicable_parts": ["rotational", "bore-located prismatic"],
+    "supported_setups": ["bore datum", "turning"],
+    "capability_note": "仅当孔已完成且被批准作为定位基准时使用；需验证胀紧变形与同轴度能力",
+    "source": "通用候选方案",
+    "verification_status": "candidate_requires_fixture_engineer_approval"
+  }
+]

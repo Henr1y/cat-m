@@ -1,0 +1,164 @@
+{
+  "schema": "BIT-AP242-QIF-Benchmark/1.1",
+  "selection_note": "NIST MBE PMI geometries. QIF 3.0 Community files exist for six parts and those runs are the full-capability paired mode. Five additional unique geometries have public AP242 semantic PMI but no public QIF 3.0 MBD; they run in the documented AP242-only degraded mode. Two STC files are PMI-lite controls of FTC-07/FTC-10 geometry, not independent parts. QIF Results are not present and are not used as measurement truth.",
+  "sources": {
+    "ap242": "NIST MBE PMI Validation and Conformance Testing public STEP AP242 files (https://www.nist.gov/ctl/smart-connected-systems-division/smart-connected-manufacturing-systems-group/mbe-pmi-0)",
+    "qif": "QIF Community NISTmodels QIF 3.0 MBD samples (https://github.com/QualityInformationFramework/qif-community/tree/master/samples/NISTmodels)"
+  },
+  "official_paired_subset": ["CTC-01", "CTC-03", "CTC-05", "FTC-06", "FTC-08", "FTC-09"],
+  "solver_mesh_inventory": {
+    "available": ["CTC-01"],
+    "note": "Only CTC-01 currently has an audited ANSYS SOLID187 DAT plus QIF-indexed triangle_face_mapping.csv. Remaining paired cases keep the labelled CAD surface-mesh proxy until scripts/build_solver_meshes.py is run. AP242-only cases cannot consume QIF-indexed ANSYS mappings."
+  },
+  "cases": [
+    {
+      "case_id": "CTC-01",
+      "ap242": "nist/nist_ctc_01_asme1_ap242-e1.stp",
+      "qif": "nist/nist_ctc_01_asme1_ap242.qif",
+      "input_mode": "ap242_qif_paired",
+      "geometry_family": "CTC-01",
+      "pmi_pack": "combined_test_case",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "baseline component test case",
+      "expected_mesh_role": "solver_mesh"
+    },
+    {
+      "case_id": "CTC-02",
+      "ap242": "nist/nist_ctc_02_asme1_ap242-e2.stp",
+      "qif": null,
+      "input_mode": "ap242_only",
+      "geometry_family": "CTC-02",
+      "pmi_pack": "combined_test_case",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "unique geometry; no public QIF 3.0 MBD; AP242-only degraded mode",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "CTC-03",
+      "ap242": "nist/nist_ctc_03_asme1_ap242-e2.stp",
+      "qif": "nist/nist_ctc_03_asme1_ap242.qif",
+      "input_mode": "ap242_qif_paired",
+      "geometry_family": "CTC-03",
+      "pmi_pack": "combined_test_case",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "component test case with a different AP242 edition",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "CTC-04",
+      "ap242": "nist/nist_ctc_04_asme1_ap242-e1.stp",
+      "qif": null,
+      "input_mode": "ap242_only",
+      "geometry_family": "CTC-04",
+      "pmi_pack": "combined_test_case",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "unique geometry; no public QIF 3.0 MBD; AP242-only degraded mode",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "CTC-05",
+      "ap242": "nist/nist_ctc_05_asme1_ap242-e1.stp",
+      "qif": "nist/nist_ctc_05_asme1_ap242.qif",
+      "input_mode": "ap242_qif_paired",
+      "geometry_family": "CTC-05",
+      "pmi_pack": "combined_test_case",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "larger component test case",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "FTC-06",
+      "ap242": "nist/nist_ftc_06_asme1_ap242-e2.stp",
+      "qif": "nist/nist_ftc_06_asme1_ap242.qif",
+      "input_mode": "ap242_qif_paired",
+      "geometry_family": "FTC-06",
+      "pmi_pack": "fully_toleranced",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "fully toleranced case",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "FTC-07",
+      "ap242": "nist/nist_ftc_07_asme1_ap242-e2.stp",
+      "qif": null,
+      "input_mode": "ap242_only",
+      "geometry_family": "FTC-07",
+      "pmi_pack": "fully_toleranced",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "unique geometry; no public QIF 3.0 MBD; AP242-only degraded mode",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "FTC-08",
+      "ap242": "nist/nist_ftc_08_asme1_ap242-e2.stp",
+      "qif": "nist/nist_ftc_08_asme1_ap242-1.qif",
+      "input_mode": "ap242_qif_paired",
+      "geometry_family": "FTC-08",
+      "pmi_pack": "fully_toleranced",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "large fully toleranced stress case",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "FTC-09",
+      "ap242": "nist/nist_ftc_09_asme1_ap242-e1.stp",
+      "qif": "nist/nist_ftc_09_asme1_ap242.qif",
+      "input_mode": "ap242_qif_paired",
+      "geometry_family": "FTC-09",
+      "pmi_pack": "fully_toleranced",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "fully toleranced plate; newly added paired QIF 3.0 case",
+      "expected_mesh_role": "nominal_surface_mesh_proxy",
+      "coverage_floors": {
+        "ap242_primary": 0.90,
+        "qif_face": 0.90,
+        "exact_or_equivalent": 0.85
+      },
+      "known_limitations": "AP242 and QIF bounding boxes differ by a factor of two (identity gate records scale 0.5). Face counts 158 vs 161, so first-pass association sits near 0.94 and below the original five-case 0.95 regression floor. No audited ANSYS carrier yet; CAD-proxy SMS currently yields non-physical POSITION utilizations."
+    },
+    {
+      "case_id": "FTC-10",
+      "ap242": "nist/nist_ftc_10_asme1_ap242-e2.stp",
+      "qif": null,
+      "input_mode": "ap242_only",
+      "geometry_family": "FTC-10",
+      "pmi_pack": "fully_toleranced",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "unique geometry; no public QIF 3.0 MBD; AP242-only degraded mode",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "FTC-11",
+      "ap242": "nist/nist_ftc_11_asme1_ap242-e2.stp",
+      "qif": null,
+      "input_mode": "ap242_only",
+      "geometry_family": "FTC-11",
+      "pmi_pack": "fully_toleranced",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "unique geometry; no public QIF 3.0 MBD; AP242-only degraded mode",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "STC-07",
+      "ap242": "nist/nist_stc_07_asme1_ap242-e3.stp",
+      "qif": null,
+      "input_mode": "ap242_only",
+      "geometry_family": "FTC-07",
+      "pmi_pack": "simplified_test_case",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "PMI-lite control of FTC-07 geometry (not an independent part)",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    },
+    {
+      "case_id": "STC-10",
+      "ap242": "nist/nist_stc_10_asme1_ap242-e2.stp",
+      "qif": null,
+      "input_mode": "ap242_only",
+      "geometry_family": "FTC-10",
+      "pmi_pack": "simplified_test_case",
+      "material_hint": "Aluminum alloy (research assumption; source model does not encode material)",
+      "role": "PMI-lite control of FTC-10 geometry (not an independent part)",
+      "expected_mesh_role": "nominal_surface_mesh_proxy"
+    }
+  ]
+}

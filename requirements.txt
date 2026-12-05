@@ -1,0 +1,2 @@
+-e .[test,neural]
+# Install pythonocc-core, DGL and occwl through the CAD environment instructions.

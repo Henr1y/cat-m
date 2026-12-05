@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cat-m"
+version = "4.0.0"
+description = "AP242-QIF evidence-constrained process planning and predictive tolerancing"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+  "fastapi>=0.115,<1", "uvicorn>=0.30,<1", "python-multipart>=0.0.18",
+  "httpx>=0.27,<1", "numpy>=1.24,<2", "scipy>=1.10,<1.16",
+  "trimesh>=4.12,<5", "matplotlib>=3.8,<4", "scikit-learn>=1.4,<1.8",
+  "networkx>=3,<4", "pillow>=10,<12", "openai>=1.40", "python-dotenv>=1",
+  "defusedxml>=0.7", "vtk>=9,<10"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "orjson>=3"]
+diagnostics = ["pefile>=2024.8"]
+neural = ["torch==2.3.1", "torchvision==0.18.1", "timm==0.9.16",
+          "torchmetrics==1.4.0", "torch-ema==0.3", "numba==0.60.0", "h5py==3.11.0"]
+
+[tool.setuptools.packages.find]
+include = ["tolrag*", "New_AAGNET*"]
+
+[tool.setuptools.package-data]
+New_AAGNET = ["decoder.json", "checkpoints/cuda_v1/decoder.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "New_AAGNET/tests"]
+markers = ["integration: CAD or process-isolated integration checks"]

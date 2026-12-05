@@ -1,0 +1,58 @@
+[
+  {
+    "id": "haas_vf2",
+    "manufacturer": "Haas",
+    "model": "VF-2",
+    "machine_type": "3-axis vertical machining center",
+    "supported_processes": ["spot_drilling", "drilling", "reaming", "rough_milling", "finish_milling", "chamfer_milling", "groove_milling"],
+    "verified_specs": {"travel_mm": {"x": 762, "y": 406, "z": 508}, "spindle_max_rpm": 8100, "spindle_power_kw": 22.4, "spindle_max_torque_nm": 122, "taper": "40 taper", "tool_capacity": 20},
+    "source": "https://www.haascnc.com/machines/vertical-mills/vf-series/models/small/vf-2.html",
+    "verified_date": "2026-07-30",
+    "note": "官网标准配置；实际实验室设备选件和精度状态需现场核对"
+  },
+  {
+    "id": "haas_st20",
+    "manufacturer": "Haas",
+    "model": "ST-20",
+    "machine_type": "CNC turning center",
+    "supported_processes": ["turning", "drilling", "reaming"],
+    "verified_specs": {"max_cutting_diameter_mm": 330, "max_cutting_length_mm": 572, "bar_capacity_mm": 64, "spindle_max_rpm": 4000, "spindle_power_kw": 14.9, "spindle_max_torque_nm": 203, "tool_stations": 12},
+    "source": "https://www.haascnc.com/machines/lathes/st/models/standard/st-20.html",
+    "verified_date": "2026-07-30",
+    "note": "官网标准配置；不能由这些规格推导实际过程能力"
+  },
+  {
+    "id": "mazak_variaxis_j500_5x",
+    "manufacturer": "Mazak",
+    "model": "VARIAXIS j-500/5X",
+    "machine_type": "simultaneous 5-axis vertical machining center",
+    "supported_processes": ["spot_drilling", "drilling", "reaming", "rough_milling", "finish_milling", "chamfer_milling", "groove_milling"],
+    "verified_specs": {"pallet_mm": "Ø500 × 400", "spindle_max_rpm": 12000, "max_workpiece_mm": "Ø500 × 350", "tool_shank": "BIG-PLUS No.40"},
+    "source": "https://www.mazak.com/us-en/products/variaxis-j/",
+    "verified_date": "2026-07-30",
+    "note": "用于复杂多面/自由曲面候选；最终能力取决于具体配置和校准"
+  },
+  {
+    "id": "generic_surface_grinder",
+    "manufacturer": "待录入实验室资产",
+    "model": "平面磨床候选",
+    "machine_type": "surface grinder",
+    "supported_processes": ["surface_grinding"],
+    "verified_specs": {},
+    "source": "实验室设备台账待补",
+    "verified_date": null,
+    "note": "必须补充行程、砂轮线速度范围、主轴精度、工作台平面度和冷却过滤信息"
+  },
+  {
+    "id": "generic_honing_machine",
+    "manufacturer": "待录入实验室资产",
+    "model": "立式/卧式珩磨机候选",
+    "machine_type": "honing machine",
+    "supported_processes": ["honing"],
+    "verified_specs": {},
+    "source": "实验室设备台账待补",
+    "verified_date": null,
+    "note": "必须补充孔径范围、行程、主轴/往复速度、珩磨压力控制与在线量仪"
+  }
+]
+

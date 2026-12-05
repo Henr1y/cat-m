@@ -1,0 +1,103 @@
+[
+  {
+    "id": "spot_drilling",
+    "name": "点钻/定心",
+    "applicable_features": ["through_hole", "blind_hole"],
+    "typical_capability": {"purpose": "降低后续钻头偏斜，不能单独保证最终孔精度"},
+    "research_starting_window": {"vc_m_per_min": "20-80", "feed_mm_per_rev": "0.03-0.12"},
+    "inspection": "目视/位置首检，最终位置精度由后续孔加工与基准体系保证",
+    "source": "https://www.secotools.com/article/seco_holemaking_solutions_51298dc",
+    "scope": "研究起始窗口；按材料、直径、刀具牌号核定"
+  },
+  {
+    "id": "drilling",
+    "name": "钻孔",
+    "applicable_features": ["through_hole", "blind_hole"],
+    "typical_capability": {"quality": "半精孔前序", "surface_risk": "螺旋进给纹、入口毛刺、出口崩边、轴线漂移"},
+    "research_starting_window": {"vc_m_per_min": "15-100", "feed_mm_per_rev": "0.05-0.30"},
+    "inspection": "塞规/内径量仪；位置度关键孔增加坐标测量",
+    "source": "https://www.secotools.com/article/seco_holemaking_solutions_51298dc",
+    "scope": "跨材料宽范围，仅供检索与方案初选"
+  },
+  {
+    "id": "reaming",
+    "name": "铰孔",
+    "applicable_features": ["through_hole", "blind_hole"],
+    "typical_capability": {"purpose": "钻后去除小余量，改善孔尺寸、形状和表面质量", "surface_risk": "喇叭口、锥度、颤纹、积屑瘤拉伤"},
+    "research_starting_window": {"vc_m_per_min": "5-35", "feed_mm_per_rev": "0.08-0.50", "stock_allowance_mm": "0.1-0.5"},
+    "inspection": "气动量仪/内径比较仪；形状要求用圆度仪或 CMM",
+    "source": "https://www.secotools.com/article/seco_reaming_solutions",
+    "scope": "研究起始窗口；余量必须随孔径、材料和铰刀结构核定"
+  },
+  {
+    "id": "rough_milling",
+    "name": "粗铣",
+    "applicable_features": ["pocket", "slot", "passage", "plane"],
+    "typical_capability": {"purpose": "高效去除余量并为半精/精加工保留均匀余量", "surface_risk": "刀纹、让刀、振纹、接刀台阶"},
+    "research_starting_window": {"vc_m_per_min": "60-220", "fz_mm_per_tooth": "0.04-0.18", "radial_engagement": "10%-50%D", "axial_depth": "0.2-1.0D"},
+    "inspection": "余量、基准和变形趋势检查",
+    "source": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf",
+    "scope": "不绑定材料牌号的研究宽窗口"
+  },
+  {
+    "id": "finish_milling",
+    "name": "精铣",
+    "applicable_features": ["pocket", "slot", "passage", "plane", "round", "freeform"],
+    "typical_capability": {"purpose": "在稳定装夹和刀具状态下控制最终尺寸/轮廓", "surface_risk": "周期性刀纹、走刀接痕、刀具跳动造成多峰纹理、颤振波纹"},
+    "research_starting_window": {"vc_m_per_min": "80-300", "fz_mm_per_tooth": "0.01-0.10", "radial_engagement": "2%-15%D", "finish_allowance_mm": "0.1-0.5"},
+    "inspection": "CMM/轮廓仪；Ra 要求用轮廓法或面形貌测量",
+    "source": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf",
+    "scope": "研究起始窗口；切削速度必须按刀具厂商材料组数据选取"
+  },
+  {
+    "id": "chamfer_milling",
+    "name": "倒角铣削",
+    "applicable_features": ["chamfer"],
+    "typical_capability": {"surface_risk": "倒角宽度不均、入口毛刺、刀尖跳动纹"},
+    "research_starting_window": {"vc_m_per_min": "60-240", "fz_mm_per_tooth": "0.01-0.08", "radial_depth_mm": "按倒角尺寸"},
+    "inspection": "倒角规/影像测量；功能边去毛刺复检",
+    "source": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf",
+    "scope": "研究起始窗口"
+  },
+  {
+    "id": "groove_milling",
+    "name": "槽精铣",
+    "applicable_features": ["Oring", "slot"],
+    "typical_capability": {"surface_risk": "侧壁锥度、底面接刀痕、刀具挠曲导致槽宽漂移"},
+    "research_starting_window": {"vc_m_per_min": "50-220", "fz_mm_per_tooth": "0.01-0.08", "radial_engagement": "避免满槽精加工"},
+    "inspection": "槽宽/槽深量规或 CMM；密封槽增加轮廓与粗糙度检查",
+    "source": "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-milling-metric-enu.pdf",
+    "scope": "研究起始窗口"
+  },
+  {
+    "id": "surface_grinding",
+    "name": "平面磨削",
+    "applicable_features": ["plane"],
+    "typical_capability": {"purpose": "精化平面尺寸、平面度与表面纹理", "surface_risk": "单向磨痕、砂轮跳动波纹、磨削烧伤、热变形"},
+    "research_starting_window": {"wheel_speed_m_per_s": "20-35", "downfeed_mm_per_pass": "0.002-0.02", "spark_out": "按稳定性设置"},
+    "inspection": "平面度/CMM、粗糙度、烧伤检测；关键件增加残余应力或金相抽检",
+    "source": "https://doi.org/10.1016/j.procir.2018.03.087",
+    "scope": "通用研究窗口，不替代砂轮与材料工艺卡"
+  },
+  {
+    "id": "honing",
+    "name": "孔珩磨",
+    "applicable_features": ["through_hole", "blind_hole"],
+    "typical_capability": {"purpose": "改善孔的圆度、圆柱度与交叉网纹表面", "surface_risk": "交叉角不当、局部过珩、入口喇叭口、磨粒嵌入"},
+    "research_starting_window": {"cross_hatch_angle_deg": "20-60", "stock_allowance_mm": "0.01-0.08", "pressure": "按珩磨条和材料试验确定"},
+    "inspection": "气动量仪、圆度/圆柱度仪、表面轮廓参数与平台珩磨参数",
+    "source": "https://www.iso.org/standard/74591.html",
+    "scope": "研究起始窗口；设备厂商与珩磨条参数优先"
+  },
+  {
+    "id": "turning",
+    "name": "车削",
+    "applicable_features": ["cylinder", "round", "thread"],
+    "typical_capability": {"surface_risk": "螺旋走刀纹、主轴跳动引起圆度误差、颤振波纹、锥度"},
+    "research_starting_window": {"vc_m_per_min": "60-300", "feed_mm_per_rev": "0.03-0.35", "depth_of_cut_mm": "0.1-3.0"},
+    "inspection": "外径/内径量仪、圆度/圆柱度、粗糙度；同轴要求用同基准测量",
+    "source": "https://www.secotools.com/article/turning_application",
+    "scope": "跨材料宽范围，仅作研究初选"
+  }
+]
+

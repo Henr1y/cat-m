@@ -1,0 +1,260 @@
+{
+  "schema": "BIT-SMS-Mechanism-Library/1.0",
+  "status": "literature_calibrated_research_ranges",
+  "decomposition_basis": {
+    "taxonomy": "DIN 4760 表面偏差阶次分类：1-2阶形状误差（装夹/机床几何→setup_form）、3阶波纹度（机床动态→machine_waviness）、3-4阶周期刀纹（运动学进给→process_tool_marks）、4-5阶随机粗糙度（晶粒/切屑随机过程→stochastic_roughness）",
+    "source": "DIN 4760:1982 Gestaltabweichungen; Whitehouse D.J., Handbook of Surface and Nanometrology, 2nd ed., CRC Press, 2011, ch.2"
+  },
+  "amplitude_model": {
+    "formula": "amplitude_mm = (form_pv_um * length_factor + waviness_pv_um + rz_over_ra * ra_um) / 2 / 1000",
+    "length_factor": "clamp(face_characteristic_length_mm / 100, 0.15, 3.0)：形状误差近似随特征尺寸线性增长，小面收敛到装夹级下限",
+    "peak_convention": "数值引擎把组合场归一化到 max|field| = amplitude，因此场的 P-V ≤ 2*amplitude",
+    "rz_over_ra_basis": "随机主导表面 Rz≈5-7·Ra，周期刀纹主导表面 Rz≈4-5·Ra（Whitehouse 2011; ISO 21920-2:2021 参数定义）"
+  },
+  "mechanism_weight_rule": "四个机理权重 = 各自 P-V 分量 / 总 P-V；周期/随机粗糙度按 deterministic_mark_share 划分",
+  "wavelength_model": {
+    "convention": "机理场以物理波长(mm)合成：process_tool_marks 波长≈进给运动学刀痕间距（每转/每齿进给），machine_waviness 波长≈机床动态特征波长；载体网格的可解析最小波长=3×中位边长，低于该值的机理波长被钳制并在 face_metrics 中标记 alias_clamped",
+    "source": "Kalpakjian & Schmid 2020（进给刀痕运动学 Rz≈f²/8rε）；Whitehouse 2011 ch.2（波纹度频带）；采样定理（混叠防护）"
+  },
+  "common_sources": [
+    "Machinery's Handbook, 31st ed., Industrial Press, 2020 — Surface Texture 章 'Surface Roughness Produced by Common Production Methods'（源自 ASME B46.1）",
+    "Kalpakjian S., Schmid S.R., Manufacturing Engineering and Technology, 8th ed., Pearson, 2020 — 各工艺可达 Ra 与公差表",
+    "Tschätsch H., Applied Machining Technology, Springer, 2009 — 各工艺可达精度（IT、形状误差）表",
+    "ISO 286-1:2010 — 标准公差等级 IT 定义",
+    "DIN 4760:1982 — 表面偏差阶次分类",
+    "Whitehouse D.J., Handbook of Surface and Nanometrology, 2nd ed., CRC Press, 2011 — Rz/Ra 经验比与表面成分分解"
+  ],
+  "processes": {
+    "rough_milling": {
+      "ra_um": {
+        "min": 3.2,
+        "typical": 6.3,
+        "max": 12.5
+      },
+      "rz_over_ra": 4.5,
+      "form_um_per_100mm": {
+        "min": 30.0,
+        "typical": 60.0,
+        "max": 120.0
+      },
+      "waviness_pv_um": {
+        "min": 8.0,
+        "typical": 15.0,
+        "max": 25.0
+      },
+      "it_grades": "IT11-IT13",
+      "deterministic_mark_share": 0.7,
+      "note": "大切深断续切削：让刀与振纹主导波纹度，进给刀痕周期显著",
+      "waviness_wavelength_mm": 12.0,
+      "tool_mark_wavelength_mm": 1.5
+    },
+    "finish_milling": {
+      "ra_um": {
+        "min": 0.8,
+        "typical": 1.6,
+        "max": 3.2
+      },
+      "rz_over_ra": 4.5,
+      "form_um_per_100mm": {
+        "min": 10.0,
+        "typical": 20.0,
+        "max": 40.0
+      },
+      "waviness_pv_um": {
+        "min": 3.0,
+        "typical": 6.0,
+        "max": 10.0
+      },
+      "it_grades": "IT8-IT11",
+      "deterministic_mark_share": 0.7,
+      "note": "小切宽精铣：运动学进给刀纹为主导确定性成分",
+      "waviness_wavelength_mm": 10.0,
+      "tool_mark_wavelength_mm": 0.5
+    },
+    "groove_milling": {
+      "ra_um": {
+        "min": 0.8,
+        "typical": 1.6,
+        "max": 3.2
+      },
+      "rz_over_ra": 4.5,
+      "form_um_per_100mm": {
+        "min": 10.0,
+        "typical": 20.0,
+        "max": 40.0
+      },
+      "waviness_pv_um": {
+        "min": 3.0,
+        "typical": 6.0,
+        "max": 10.0
+      },
+      "it_grades": "IT8-IT11",
+      "deterministic_mark_share": 0.7,
+      "note": "与精铣同族；刀具挠曲附加的槽宽漂移记入 form 分量上限",
+      "waviness_wavelength_mm": 10.0,
+      "tool_mark_wavelength_mm": 0.5
+    },
+    "chamfer_milling": {
+      "ra_um": {
+        "min": 1.6,
+        "typical": 3.2,
+        "max": 6.3
+      },
+      "rz_over_ra": 4.5,
+      "form_um_per_100mm": {
+        "min": 10.0,
+        "typical": 20.0,
+        "max": 60.0
+      },
+      "waviness_pv_um": {
+        "min": 3.0,
+        "typical": 6.0,
+        "max": 12.0
+      },
+      "it_grades": "IT10-IT12",
+      "deterministic_mark_share": 0.7,
+      "note": "短棱边过渡特征，形状分量因特征尺寸小而实际受 length_factor 下限约束",
+      "waviness_wavelength_mm": 10.0,
+      "tool_mark_wavelength_mm": 0.8
+    },
+    "spot_drilling": {
+      "ra_um": {
+        "min": 1.6,
+        "typical": 3.2,
+        "max": 6.3
+      },
+      "rz_over_ra": 5.0,
+      "form_um_per_100mm": {
+        "min": 20.0,
+        "typical": 40.0,
+        "max": 80.0
+      },
+      "waviness_pv_um": {
+        "min": 5.0,
+        "typical": 8.0,
+        "max": 15.0
+      },
+      "it_grades": "IT10-IT13",
+      "deterministic_mark_share": 0.7,
+      "note": "定心工序，表面为后续钻孔去除；参数仅用于过渡面",
+      "waviness_wavelength_mm": 6.0,
+      "tool_mark_wavelength_mm": 0.3
+    },
+    "drilling": {
+      "ra_um": {
+        "min": 1.6,
+        "typical": 3.2,
+        "max": 6.3
+      },
+      "rz_over_ra": 5.0,
+      "form_um_per_100mm": {
+        "min": 20.0,
+        "typical": 40.0,
+        "max": 80.0
+      },
+      "waviness_pv_um": {
+        "min": 5.0,
+        "typical": 8.0,
+        "max": 15.0
+      },
+      "it_grades": "IT10-IT13",
+      "deterministic_mark_share": 0.7,
+      "note": "螺旋进给纹 + 轴线漂移；孔的 form 分量对应直线度/圆柱度级偏差",
+      "waviness_wavelength_mm": 6.0,
+      "tool_mark_wavelength_mm": 0.3
+    },
+    "reaming": {
+      "ra_um": {
+        "min": 0.8,
+        "typical": 1.6,
+        "max": 3.2
+      },
+      "rz_over_ra": 4.5,
+      "form_um_per_100mm": {
+        "min": 5.0,
+        "typical": 10.0,
+        "max": 20.0
+      },
+      "waviness_pv_um": {
+        "min": 2.0,
+        "typical": 4.0,
+        "max": 8.0
+      },
+      "it_grades": "IT6-IT9",
+      "deterministic_mark_share": 0.7,
+      "note": "小余量修孔，尺寸/形状显著优于钻孔；喇叭口风险记入 form 上限",
+      "waviness_wavelength_mm": 6.0,
+      "tool_mark_wavelength_mm": 0.4
+    },
+    "honing": {
+      "ra_um": {
+        "min": 0.1,
+        "typical": 0.4,
+        "max": 0.8
+      },
+      "rz_over_ra": 5.5,
+      "form_um_per_100mm": {
+        "min": 2.0,
+        "typical": 4.0,
+        "max": 10.0
+      },
+      "waviness_pv_um": {
+        "min": 1.0,
+        "typical": 2.0,
+        "max": 4.0
+      },
+      "it_grades": "IT4-IT6",
+      "deterministic_mark_share": 0.35,
+      "note": "磨粒随机切削主导，交叉网纹为弱周期成分，随机粗糙度占比高",
+      "waviness_wavelength_mm": 5.0,
+      "tool_mark_wavelength_mm": 0.8
+    },
+    "surface_grinding": {
+      "ra_um": {
+        "min": 0.1,
+        "typical": 0.4,
+        "max": 1.6
+      },
+      "rz_over_ra": 5.5,
+      "form_um_per_100mm": {
+        "min": 2.0,
+        "typical": 4.0,
+        "max": 10.0
+      },
+      "waviness_pv_um": {
+        "min": 1.0,
+        "typical": 2.5,
+        "max": 5.0
+      },
+      "it_grades": "IT4-IT7",
+      "deterministic_mark_share": 0.35,
+      "note": "磨粒随机划痕主导；砂轮跳动波纹与热变形记入波纹/形状分量",
+      "waviness_wavelength_mm": 6.0,
+      "tool_mark_wavelength_mm": 0.15
+    },
+    "turning": {
+      "ra_um": {
+        "min": 0.4,
+        "typical": 1.6,
+        "max": 6.3
+      },
+      "rz_over_ra": 4.5,
+      "form_um_per_100mm": {
+        "min": 10.0,
+        "typical": 20.0,
+        "max": 40.0
+      },
+      "waviness_pv_um": {
+        "min": 3.0,
+        "typical": 5.0,
+        "max": 10.0
+      },
+      "it_grades": "IT6-IT11",
+      "deterministic_mark_share": 0.7,
+      "note": "运动学螺旋走刀纹 Rz≈f²/(8·rε) 主导确定性成分",
+      "waviness_wavelength_mm": 8.0,
+      "tool_mark_wavelength_mm": 0.3
+    }
+  },
+  "boundary": "以上是跨材料的文献研究区间，用于预测性 SMS 的幅值标定与自洽性检验；不替代具体机床-刀具-材料组合的实测工艺能力。"
+}
