@@ -1,11 +1,12 @@
 name: cat-m
 channels:
   - conda-forge
+  - lambouj
 dependencies:
   - python=3.10
   - pythonocc-core=7.5.1
   - occt=7.5.1
-  - occwl=2.0.2
+  - lambouj::occwl=2.0.2
   - libdeflate=1.14
   - pip
   - pip:
